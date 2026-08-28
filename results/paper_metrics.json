@@ -1,0 +1,54 @@
+{
+  "submission_alignment_date": "2026-08-27",
+  "library": {
+    "source_labels": 446,
+    "target_library": 155,
+    "target_scaffolds": {"Hz": 90, "5AP": 55, "BN-PAH": 10},
+    "pre_acquisition_target_labels": 19
+  },
+  "acquisition": {
+    "ensemble_members": 10,
+    "pooled_training_labels": 465,
+    "selected": 16,
+    "completed_in_round": 15,
+    "negative_or_dark_negative_in_round": 7,
+    "allocation": {"dispersion": 5, "near_zero": 5, "oscillator_weighted": 4, "raw_distance": 2},
+    "prospective_scaffold_table": [[7, 3], [0, 5]],
+    "prospective_fisher_two_sided_p": 0.02564102564102564
+  },
+  "final_electronic_structure_cohort": {
+    "n": 35,
+    "negative_or_dark_negative": 13,
+    "hz_evaluated": 27,
+    "hz_negative_or_dark_negative": 13,
+    "non_hz_evaluated": 8,
+    "non_hz_negative_or_dark_negative": 0,
+    "fisher_two_sided_p": 0.015245230461483794
+  },
+  "retrospective_ml": {
+    "prespecified_n": 33,
+    "sensitivity_n": 34,
+    "shared_descriptors": 54,
+    "pca_components": 32,
+    "rdkit_descriptors": 22,
+    "residual_delta_transfer_n33": {
+      "MAE_meV": 52.086959787019026,
+      "RMSE_meV": 66.92099932473117,
+      "sign_accuracy": 0.7878787878787878,
+      "Spearman_rho": 0.7496657754010696
+    }
+  },
+  "scscc2_targeted_audit": {
+    "n": 13,
+    "sign_agreement": 13,
+    "mean_absolute_method_shift_meV": 109.84153846153845,
+    "minimum_absolute_method_shift_meV": 10.09,
+    "maximum_absolute_method_shift_meV": 193.74,
+    "interpretation": "Targeted ADC(2)-screened cohort; sign consistency only, not an unbiased validation sample or a geometry-controlled method-bias estimate."
+  },
+  "kinetics": {
+    "completed": 12,
+    "non_positive_lambda_T": 9,
+    "interpretation": "Mechanistic Marcus estimates; not quantitative rate predictions or a definitive ranking."
+  }
+}

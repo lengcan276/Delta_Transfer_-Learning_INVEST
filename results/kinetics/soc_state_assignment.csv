@@ -1,0 +1,13 @@
+molecule,singlet_state,triplet_state,SOC_value_cm-1,geometry_used,SOC_S1geom_cm-1,SOC_T1geom_cm-1,SOC_ratio_T1_over_S1,SOC_convention,n_sublevels,confidence
+Hz_NH23,S1,T1,0.001914,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.001914,0.03787,19.787,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_DMAC1_NPh21_CF31,S1,T1,0.015621,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.015621,0.07061,4.52,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_NPh22_SO2Ph1,S1,T1,0.047853,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.047853,0.107544,2.247,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_POZ1_NPh21_CF31,S1,T1,0.007343,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.007343,0.155931,21.236,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_NEt22_CF31,S1,T1,1.031355,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),1.031355,1.26304,1.225,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_DMAC2_SO2Ph1,S1,T1,0.006455,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.006455,0.020296,3.144,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_NH22_SO2Ph1,S1,T1,1.363163,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),1.363163,1.825356,1.339,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_DMAC1_NPh21_SO2Ph1,S1,T1,0.012358,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.012358,0.071489,5.785,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_Cz1_NPh21_CF31,S1,T1,0.040675,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.040675,0.074059,1.821,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_NPh21_Cz2,S1,T1,0.051728,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.051728,0.001771,0.034,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_NEt21_NPh22,S1,T1,0.119447,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.119447,0.179797,1.505,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high
+Hz_NPh22_CN1,S1,T1,0.03146,S1_optimised_geometry (SOC_ORCA/S1_opt.xyz),0.03146,1.172094,37.257,"total SOCME norm: sqrt(|Z|^2+|X|^2+|Y|^2) == sqrt(sum_MS |<T,MS|Hso|S>|^2); NOT an RMS (no 1/sqrt(3))",3,high

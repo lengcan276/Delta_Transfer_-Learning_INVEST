@@ -1,0 +1,61 @@
+molecule,set,driving_force_definition,lambda_choice,dG_RISC_eV,lambda_eV,dG_plus_lambda_eV,activation_eV,k_ISC_s-1,k_RISC_s-1,geometry_status,lambda_status
+Hz_NH23,V_sum,vertical (as delivered),lambda_sum,-0.55787,0.2747,-0.2832,0.0730,5e-08,1e+02,OK,NORMAL
+Hz_NH23,V_avg,vertical (as delivered),lambda_average,-0.55787,0.1373,-0.4206,0.3221,4e-12,1e-02,OK,NORMAL
+Hz_NH23,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.48047,0.2747,-0.2058,0.0385,3e-06,4e+02,OK,NORMAL
+Hz_NH23,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.48047,0.1373,-0.3432,0.2144,5e-09,6e-01,OK,NORMAL
+Hz_NH23,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.75517,0.1373,-0.6179,0.6951,1e-21,5e-09,OK,NORMAL
+Hz_DMAC1_NPh21_CF31,V_sum,vertical (as delivered),lambda_sum,-0.22033,0.0536,-0.1667,0.1297,4e-01,2e+03,OK,UNRESOLVED
+Hz_DMAC1_NPh21_CF31,V_avg,vertical (as delivered),lambda_average,-0.22033,0.0268,-0.1935,0.3494,1e-04,5e-01,OK,UNRESOLVED
+Hz_DMAC1_NPh21_CF31,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.27693,0.0536,-0.2233,0.2326,7e-04,3e+01,OK,UNRESOLVED
+Hz_DMAC1_NPh21_CF31,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.27693,0.0268,-0.2501,0.5836,1e-09,6e-05,OK,UNRESOLVED
+Hz_DMAC1_NPh21_CF31,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.33053,0.0268,-0.3037,0.8606,4e-15,1e-09,OK,UNRESOLVED
+Hz_NPh22_SO2Ph1,V_sum,vertical (as delivered),lambda_sum,-0.21444,0.3354,+0.1210,0.0109,2e+02,7e+05,OK,UNRESOLVED
+Hz_NPh22_SO2Ph1,V_avg,vertical (as delivered),lambda_average,-0.21444,0.1677,-0.0467,0.0033,3e+02,1e+06,OK,UNRESOLVED
+Hz_NPh22_SO2Ph1,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.35634,0.3354,-0.0209,0.0003,1e+00,1e+06,OK,UNRESOLVED
+Hz_NPh22_SO2Ph1,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.35634,0.1677,-0.1886,0.0530,2e-01,2e+05,OK,UNRESOLVED
+Hz_NPh22_SO2Ph1,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.69174,0.1677,-0.5240,0.4094,5e-13,2e-01,OK,UNRESOLVED
+Hz_POZ1_NPh21_CF31,V_sum,vertical (as delivered),lambda_sum,-0.16557,0.3603,+0.1947,0.0263,1e+01,8e+03,OK,UNRESOLVED
+Hz_POZ1_NPh21_CF31,V_avg,vertical (as delivered),lambda_average,-0.16557,0.1802,+0.0146,0.0003,5e+01,3e+04,OK,UNRESOLVED
+Hz_POZ1_NPh21_CF31,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.31447,0.3603,+0.0458,0.0015,1e-01,2e+04,OK,UNRESOLVED
+Hz_POZ1_NPh21_CF31,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.31447,0.1802,-0.1343,0.0250,6e-02,1e+04,OK,UNRESOLVED
+Hz_POZ1_NPh21_CF31,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.67477,0.1802,-0.4946,0.3393,3e-13,7e-02,OK,UNRESOLVED
+Hz_NEt22_CF31,V_sum,vertical (as delivered),lambda_sum,-0.11113,0.2168,+0.1057,0.0129,5e+06,4e+08,OK,NORMAL
+Hz_NEt22_CF31,V_avg,vertical (as delivered),lambda_average,-0.11113,0.1084,-0.0027,0.0000,1e+07,8e+08,OK,NORMAL
+Hz_NEt22_CF31,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,+0.01247,0.2168,+0.2293,0.0606,9e+07,6e+07,OK,NORMAL
+Hz_NEt22_CF31,H_avg,hybrid adiabatic A (S1 ref),lambda_average,+0.01247,0.1084,+0.1209,0.0337,4e+08,2e+08,OK,NORMAL
+Hz_NEt22_CF31,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.20433,0.1084,-0.0959,0.0212,1e+05,4e+08,OK,NORMAL
+Hz_DMAC2_SO2Ph1,V_sum,vertical (as delivered),lambda_sum,-0.22579,0.0111,-0.2147,1.0381,6e-17,4e-13,OK,UNRESOLVED
+Hz_DMAC2_SO2Ph1,V_avg,vertical (as delivered),lambda_average,-0.22579,0.0056,-0.2202,2.1644,NOT_COMPUTABLE,NOT_COMPUTABLE,OK,UNRESOLVED
+Hz_DMAC2_SO2Ph1,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.29339,0.0111,-0.2823,1.7948,8e-31,7e-26,OK,UNRESOLVED
+Hz_DMAC2_SO2Ph1,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.29339,0.0056,-0.2878,3.6975,NOT_COMPUTABLE,NOT_COMPUTABLE,OK,UNRESOLVED
+Hz_DMAC2_SO2Ph1,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.30449,0.0056,-0.2989,3.9882,NOT_COMPUTABLE,NOT_COMPUTABLE,OK,UNRESOLVED
+Hz_NH22_SO2Ph1,V_sum,vertical (as delivered),lambda_sum,-0.16344,0.1475,-0.0159,0.0004,2e+06,1e+09,OK,NORMAL
+Hz_NH22_SO2Ph1,V_avg,vertical (as delivered),lambda_average,-0.16344,0.0737,-0.0897,0.0273,1e+06,6e+08,OK,NORMAL
+Hz_NH22_SO2Ph1,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.08124,0.1475,+0.0663,0.0074,4e+07,9e+08,OK,NORMAL
+Hz_NH22_SO2Ph1,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.08124,0.0737,-0.0075,0.0002,8e+07,2e+09,OK,NORMAL
+Hz_NH22_SO2Ph1,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.22874,0.0737,-0.1550,0.0815,1e+04,8e+07,OK,NORMAL
+Hz_DMAC1_NPh21_SO2Ph1,V_sum,vertical (as delivered),lambda_sum,-0.20858,0.0664,-0.1422,0.0761,3e+00,8e+03,OK,UNRESOLVED
+Hz_DMAC1_NPh21_SO2Ph1,V_avg,vertical (as delivered),lambda_average,-0.20858,0.0332,-0.1754,0.2316,9e-03,3e+01,OK,UNRESOLVED
+Hz_DMAC1_NPh21_SO2Ph1,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.26018,0.0664,-0.1938,0.1414,3e-02,6e+02,OK,UNRESOLVED
+Hz_DMAC1_NPh21_SO2Ph1,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.26018,0.0332,-0.2270,0.3880,3e-06,7e-02,OK,UNRESOLVED
+Hz_DMAC1_NPh21_SO2Ph1,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.32658,0.0332,-0.2934,0.6481,9e-12,3e-06,OK,UNRESOLVED
+Hz_Cz1_NPh21_CF31,V_sum,vertical (as delivered),lambda_sum,-0.23745,0.4567,+0.2193,0.0263,2e+01,2e+05,OK,UNRESOLVED
+Hz_Cz1_NPh21_CF31,V_avg,vertical (as delivered),lambda_average,-0.23745,0.2284,-0.0091,0.0001,9e+01,9e+05,OK,UNRESOLVED
+Hz_Cz1_NPh21_CF31,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.39105,0.4567,+0.0656,0.0024,2e-01,6e+05,OK,UNRESOLVED
+Hz_Cz1_NPh21_CF31,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.39105,0.2284,-0.1627,0.0290,8e-02,3e+05,OK,UNRESOLVED
+Hz_Cz1_NPh21_CF31,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.84775,0.2284,-0.6194,0.4199,5e-16,8e-02,OK,UNRESOLVED
+Hz_NPh21_Cz2,V_sum,vertical (as delivered),lambda_sum,-0.12909,0.5137,+0.3846,0.0720,4e+02,6e+04,OK,UNRESOLVED
+Hz_NPh21_Cz2,V_avg,vertical (as delivered),lambda_average,-0.12909,0.2569,+0.1278,0.0159,5e+03,7e+05,OK,UNRESOLVED
+Hz_NPh21_Cz2,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.19059,0.5137,+0.3231,0.0508,8e+01,1e+05,OK,UNRESOLVED
+Hz_NPh21_Cz2,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.19059,0.2569,+0.0663,0.0043,7e+02,1e+06,OK,UNRESOLVED
+Hz_NPh21_Cz2,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.70429,0.2569,-0.4474,0.1948,1e-09,7e+02,OK,UNRESOLVED
+Hz_NEt21_NPh22,V_sum,vertical (as delivered),lambda_sum,-0.15462,0.5325,+0.3779,0.0670,1e+03,4e+05,OK,UNRESOLVED
+Hz_NEt21_NPh22,V_avg,vertical (as delivered),lambda_average,-0.15462,0.2663,+0.1117,0.0117,1e+04,5e+06,OK,UNRESOLVED
+Hz_NEt21_NPh22,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.19052,0.5325,+0.3420,0.0549,4e+02,6e+05,OK,UNRESOLVED
+Hz_NEt21_NPh22,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.19052,0.2663,+0.0758,0.0054,4e+03,6e+06,OK,UNRESOLVED
+Hz_NEt21_NPh22,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.72302,0.2663,-0.4567,0.1958,3e-09,4e+03,OK,UNRESOLVED
+Hz_NPh22_CN1,V_sum,vertical (as delivered),lambda_sum,-0.13614,0.3500,+0.2139,0.0327,6e+02,1e+05,GEOMETRY_FAIL,UNRESOLVED
+Hz_NPh22_CN1,V_avg,vertical (as delivered),lambda_average,-0.13614,0.1750,+0.0389,0.0022,3e+03,6e+05,GEOMETRY_FAIL,UNRESOLVED
+Hz_NPh22_CN1,H_sum,hybrid adiabatic A (S1 ref),lambda_sum,-0.51824,0.3500,-0.1682,0.0202,4e-04,2e+05,GEOMETRY_FAIL,UNRESOLVED
+Hz_NPh22_CN1,H_avg,hybrid adiabatic A (S1 ref),lambda_average,-0.51824,0.1750,-0.3432,0.1683,2e-06,9e+02,GEOMETRY_FAIL,UNRESOLVED
+Hz_NPh22_CN1,HB_avg,hybrid adiabatic B (T1 ref),lambda_average,-0.86824,0.1750,-0.6932,0.6865,5e-21,2e-06,GEOMETRY_FAIL,UNRESOLVED

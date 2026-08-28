@@ -1,189 +1,102 @@
-# INVEST Discovery via Delta Transfer Learning and Active Learning
+# Model-Guided Discovery of Inverted Singlet–Triplet Molecules
 
-Code and data for the paper: *Delta transfer learning with active learning discovers INVEST molecules from a 155-candidate focused library — and reveals when the approach fails*
+This repository contains the code, processed inputs, and machine-readable results for:
 
----
+> **Model-Guided Discovery of Inverted Singlet–Triplet Molecules through Source-Informed Learning and Correlated-Wavefunction Evaluation**
+> Can Leng and Yubing Si
 
-## Five Innovation Points
+The repository was rebuilt against the final submission files dated 27 August 2026. It intentionally excludes superseded analyses, draft manuscript files, raster figure duplicates, raw job-control files, and claims that are not present in the submitted paper.
 
-### 1. Delta Transfer Learning for Small-Sample INVEST Prediction
+## What the study does
 
-Transfer residual correction from a large source domain (446 Pollice molecules, ADC(2)/cc-pVDZ) to a small target domain (33 molecules, mixed methods) via XGBoost. LOO-CV MAE = 0.052 eV on the target domain.
+The workflow combines four distinct components that should not be conflated:
 
-- **Script:** `scripts/p0a_ablation_fixed.py`, `scripts/train_source_target_transfer.py`
-- **Result:** `results/round1_eval/p0a_ablation_paired_tests.json`
+1. A **retrospective Δ-transfer analysis** tests whether 446 historical ADC(2)/cc-pVDZ labels can be adapted to RI-ADC(2)/def2-SVP target labels.
+2. An **independent pooled acquisition ensemble** uses the 446 historical labels plus 19 pre-acquisition target labels to prioritize expensive calculations in a 155-member library.
+3. **RI-ADC(2)/def2-SVP** establishes the primary target-domain electronic-state assignments; SCS-CC2/def2-SVP is a cross-method sign-consistency check for a targeted 13-molecule shortlist.
+4. A **Marcus-type analysis** provides mechanistic estimates of direct T1→S1 accessibility for 12 candidates with completed kinetic inputs.
 
-### 2. Negative Transfer from Physics Descriptors
+All electronic-structure calculations were performed in the gas phase. Low-level target calculations used TDA-TDDFT/PBE0/def2-SVP for S1 and unrestricted ΔSCF/PBE0/def2-SVP for T1 in ORCA 6.1.0. The raw low-level gaps were used without linear calibration. Correlated calculations used TURBOMOLE V8.0 with def2-SVP one-electron and auxiliary basis sets.
 
-Counter-intuitive finding: adding physics-based features (DFT orbital energies, KS-OD descriptors, sTDA) to the delta correction model **worsens** prediction. RDKit-only achieves the best MAE (0.052 eV) vs full feature set (0.055 eV). All results are deterministic under LOO-CV (std = 0 across 10 seeds is expected, not a bug).
+## Submission-aligned result accounting
 
-- **Script:** `scripts/p0a_ablation_fixed.py`
-- **Result:** `results/round1_eval/p0a_ablation_multiseed.csv`
-- **Key finding:** Physics descriptors contribute noise > signal in small-sample cross-domain transfer
+- Historical source labels: **446** ADC(2)/cc-pVDZ molecules.
+- Target library: **155** molecules (90 heptazines, 55 5-aminopyrimidines, 10 BN/BN-PAH derivatives).
+- Pre-acquisition target labels: **19** RI-ADC(2)/def2-SVP molecules.
+- Acquisition rule: 5 ensemble-dispersion + 5 near-zero + 4 oscillator-strength-weighted + 2 raw descriptor-distance selections.
+- Prospective round: **15** RI-ADC(2) calculations completed, yielding **7** negative- or dark-negative-gap candidates.
+- One additional selected molecule, Hz_NPh23, completed after the round cutoff.
+- Final electronic-structure cohort: **35** molecules; **13** negative- or dark-negative-gap assignments, all within the 27 evaluated heptazines.
+- Prospective scaffold contrast: Hz 7/10 versus 5AP 0/5, two-sided Fisher exact `p = 0.025641`.
+- Final-cohort contrast: Hz 13/27 versus non-Hz 0/8, two-sided Fisher exact `p = 0.015245`.
 
-### 3. UQ Failure Mode Taxonomy Under OOD
+These are targeted, model-selected cohorts. The scaffold contrasts are descriptive within the explored chemical space and are not estimates of population prevalence or proof of superiority over random or scaffold-aware selection.
 
-Split conformal prediction (Vovk 2005) vs bootstrap ensemble uncertainty quantification both fail under out-of-distribution deployment, but via **different mechanisms**:
-- Conformal: miscalibrated (35.7% coverage at 95% nominal, intervals too narrow)
-- Bootstrap: calibrated but uninformative (width 0.324 eV ~ naive fixed baseline 0.320 eV)
+## Retrospective model results
 
-- **Script:** `scripts/p0b_conformal_prediction.py`
-- **Result:** `results/round1_eval/p0b_conformal_calibration.json`
-- **Key finding:** Neither UQ method provides actionable guidance for INVEST classification under OOD
+The prespecified post-acquisition ML analysis contains 33 target molecules; Hz_NH23 is excluded under the prespecified near-zero-oscillator-strength rule. A 34-molecule analysis including Hz_NH23 is provided as sensitivity analysis.
 
-### 4. Active Learning Value Reframing
+| Model, n = 33 | MAE (meV) | RMSE (meV) | Sign accuracy | Spearman ρ |
+|---|---:|---:|---:|---:|
+| Target-only, 50 trees/depth 2 | 53.5 | 65.9 | 84.8% | +0.75 |
+| Target-only, 200 trees/depth 4 | 58.9 | 74.6 | 75.8% | +0.69 |
+| Source-only, uncorrected | 145.7 | 177.7 | 33.3% | −0.16 |
+| Residual Δ-transfer | 52.1 | 66.9 | 78.8% | +0.75 |
 
-AL does NOT beat random sampling on INVEST hit rate (7/15 vs expected 13.2/15, all p-values ~ 1.0). Its value lies in:
-- **Subspace elimination:** Fisher exact test confirms Hz vs 5AP INVEST rate difference (p = 0.031)
-- **Scaffold diversity:** AL explored 5AP subspace (0% INVEST), which Hz-greedy would never visit
-- **Information gain:** 13.5% entropy reduction, CSRF = 3.27 molecules eliminated per query
+The comparable target-only and residual-correction errors do not establish superiority of Δ-transfer. The diagnostic result is that the uncorrected source prior transfers poorly, whereas target-domain correction restores useful ranking.
 
-- **Script:** `scripts/task2_baseline_significance.py`, `scripts/stats_validation.py`
-- **Result:** `results/round1_eval/task2_hz_prior_defense.json`, `results/round1_eval/stats_validation_results.json`
+## SCS-CC2 and kinetic interpretation
 
-### 5. Hierarchical Cross-Fidelity Validation (n=13 SCS-CC2 audit)
+All 13 shortlisted candidates retained a negative ΔEST sign under SCS-CC2/def2-SVP. Their mean absolute ADC(2)–SCS-CC2 shift is **109.84 meV** (range **10.09–193.74 meV**). This is a targeted within-family sign-consistency audit, not an unbiased validation sample or a geometry-controlled estimate of method bias. No binomial confidence interval is reported for this shortlist.
 
-35 molecules classified via pre-registered evidence-grade rubric with three confidence levels:
-- **high:** >= 2 independent methods agree on sign AND |DDEST| < 0.05 eV
-- **medium:** single method or sign-confirmed but |DDEST| > 0.05 eV
-- **low:** borderline, pending, or contradictory
+Marcus-type rates are mechanistic estimates, not quantitative rate predictions or a definitive candidate ranking. Nine of the 12 completed cases have non-positive λT components under the mixed protocol, and the repository retains the reported λ- and driving-force-sensitivity tables.
 
-Final tally: 10 negative_gap + 3 dark_negative_gap + 1 borderline + 21 positive_gap (0 pending, 0 unverified).
+## Repository map
 
-**SCS-CC2/def2-SVP cross-check extended from n=4 (original) to all n=13 ADC(2)-screened INVEST candidates** (the pre-registered Table 1 shortlist). 0 sign disagreement; one-sided 95% rule-of-three upper bound on within-screen sign-disagreement rate ≈ 3/13 = 0.23. All 13 SCS-CC2 ΔEST values are systematically more negative than ADC(2) (range −10 to −194 meV, mean −110 meV); framed as **method-family consistency within ADC(2)/CC2 rather than method-independent confirmation** (independent CCSD/CC3/NEVPT2 triangulation is identified as future work).
-
-- **Scripts:** `scripts/scscc2_extension/build_cross_check_n13.py` (assemble + Clopper–Pearson/rule-of-three stats), `scripts/scscc2_extension/plot_fig4_n13.py` (regenerate Fig 4), `scripts/scscc2_extension/parsers/parse_scscc2_dest.py` (robust ricc2 parser w/ self-test), `scripts/scscc2_extension/templates/run_scscc2_svp_v2.slurm` (stage-skip restart + zombie defense + auto-cleanup)
-- **Results:** `results/scscc2_extension_n13/cross_check_n13.csv`, `results/scscc2_extension_n13/stats_n13.json`
-- **Phase reports:** `results/scscc2_extension_n13/phase{0,1,2}_*.md` — geometry source decision, sanity reproduction (bit-identical), mini-batch checkpoint, Phase 2.4 plan + submission record
-- **Master table:** `results/validated_candidates_master.csv`
-
----
-
-## Repository Structure
-
-```
-.
-├── scripts/                              # Reproducible analysis scripts
-│   ├── p0a_ablation_fixed.py             # Innovation 1+2: ablation study
-│   ├── p0b_conformal_prediction.py       # Innovation 3: UQ failure taxonomy
-│   ├── task2_baseline_significance.py    # Innovation 4: AL vs baselines
-│   ├── stats_validation.py              # Innovation 4: statistical tests
-│   ├── build_validated_master.py         # Innovation 5: master table builder
-│   ├── train_source_target_transfer.py   # Delta transfer learning training
-│   ├── build_master_table.py             # Data preparation
-│   ├── compute_rdkit_features.py         # RDKit feature engineering
-│   ├── compute_physics_features.py       # Physics descriptors (DFT, KS-OD)
-│   ├── merge_feature_blocks.py           # Feature assembly
-│   ├── run_active_learning_round1.py     # Active learning loop
-│   ├── evaluate_round1_hits.py           # Round-1 evaluation
-│   ├── ingest_round1_adc2_results.py     # ADC(2) result ingestion
-│   ├── retrain_after_round1.py           # Post-round-1 retraining
-│   ├── audit_numbers.py                  # Consistency audit: paper vs canonical_metrics.json
-│   ├── 99_emit_canonical.py              # Regenerate canonical_metrics.json from raw data
-│   └── scscc2_extension/                 # Innovation 5: n=13 SCS-CC2 cross-check
-│       ├── build_cross_check_n13.py      # Assemble 13-row table + Clopper–Pearson/rule-of-three
-│       ├── plot_fig4_n13.py              # Regenerate Fig 4 with 13 markers (TNR, 300 DPI)
-│       ├── setup_scscc2_svp_on_login.sh  # Turbomole control file generator (def2-SVP)
-│       ├── parsers/parse_scscc2_dest.py  # ricc2.out parser w/ all-done precondition + selftest
-│       └── templates/run_scscc2_svp_v2.slurm  # Hardened wrapper: stage-skip, no-requeue, auto-cleanup
-├── data/
-│   ├── processed/                        # ML-ready feature tables
-│   │   ├── model_input_table.csv         # 2026 molecules, 85 features
-│   │   ├── rdkit_features.csv            # Morgan FP PCA + RDKit descriptors
-│   │   ├── physics_features.csv          # DFT orbital energies, KS-OD
-│   │   └── master_molecule_table_round1_updated.csv
-│   └── source/
-│       └── invest_master_dataset.csv     # 3444 source molecules (Pollice + Omar)
-├── results/
-│   ├── validated_candidates_master.csv   # Final 35-molecule master table
-│   ├── adc2_batch2_summary.csv           # RI-ADC(2)/def2-SVP raw results (10 molecules)
-│   ├── scscc2_batch2_summary.csv         # SCS-CC2/def2-SVP results (4 molecules, historical)
-│   ├── scscc2_extension_n13/             # Innovation 5: n=13 cross-check extension
-│   │   ├── cross_check_n13.csv           # 13-molecule cross-check table
-│   │   ├── stats_n13.json                # Clopper–Pearson + rule-of-three (0.7529/0.23)
-│   │   └── phase{0,1,2}_*.md             # Phase reports (geometry/sanity/checkpoint/plan)
-│   ├── invest_labeled_layered.csv        # L1+L2+L3 merged evidence labels
-│   ├── stgabs27_all_methods_benchmark.csv # External benchmark (STGABS27)
-│   ├── method_consistency_table.csv      # Multi-method consistency
-│   └── round1_eval/                      # Statistical evaluation outputs
-│       ├── p0a_ablation_paired_tests.json
-│       ├── p0a_ablation_multiseed.csv
-│       ├── p0b_conformal_calibration.json
-│       ├── p0b_conformal_calibration.csv
-│       ├── task2_hz_prior_defense.json
-│       ├── task2_baseline_significance.csv
-│       └── stats_validation_results.json
-├── figures/                              # Publication-quality figures
-├── requirements.txt
-└── README.md
+```text
+data/processed/
+  master_molecule_table.csv                 pre-acquisition catalog and labels
+  master_molecule_table_round1_updated.csv  post-round catalog used for ML evaluation
+  model_input_table.csv                     precomputed descriptor/model table
+results/model/                               n=33/n=34 predictions and metrics
+results/acquisition/                         selected 16 and completed prospective 15
+results/validation/                          final 35 and SCS-CC2 shortlist of 13
+results/kinetics/                            Marcus inputs, rates, and sensitivities
+scripts/                                     deterministic reproduction and audit code
+figures/                                     SVG-only figures generated from committed data
 ```
 
----
-
-## Computational Methods
-
-### L1 Screen: Delta-DFT Linear Calibration
-- Geometry: GFN2-xTB optimization
-- S1: TDA-TDDFT/PBE0/def2-SVP (ORCA 6.1.0)
-- T1: UKS delta-SCF/PBE0/def2-SVP
-- Linear correction: DEST_corr = 0.5501 * raw - 0.2127 (R^2 = 0.97, n = 5 anchors)
-
-### L2 Post-HF: RI-ADC(2)/def2-SVP
-- Turbomole 7.5.1 ricc2 module, SMP 48 cores
-- 5 singlet + 3 triplet roots
-
-### L3 Post-HF: SCS-CC2/def2-SVP
-- Turbomole 7.5.1 ricc2 with `cc2 + scs`
-- Independent second-level verification
-
-### ML: Delta Transfer Learning (XGBoost)
-- Source: 446 Pollice molecules (ADC(2)/cc-pVDZ)
-- Target: 33 molecules (mixed methods)
-- Features: 54 shared RDKit descriptors + Morgan FP PCA
-- LOO-CV MAE: 0.052 eV, sign accuracy: 78.8%
-
----
+`data/processed/model_input_table.csv` contains the precomputed feature representation. The common ML representation is 54 descriptors: 22 RDKit descriptors and 32 PCA components of radius-2, 2048-bit Morgan fingerprints. The PCA basis was fitted once on the complete feature catalog without response labels, making the reported leave-one-out analysis transductive rather than strictly inductive. Missing values use the sentinel −999; features are not scaled. Acquisition distance is Euclidean distance in the raw 54-descriptor space and is therefore scale-sensitive.
 
 ## Reproduction
 
+Create an environment from `requirements.txt`, then run:
+
 ```bash
-pip install -r requirements.txt
-
-# Innovation 1+2: Ablation study (deterministic, ~30s)
-python3 scripts/p0a_ablation_fixed.py
-
-# Innovation 3: UQ failure taxonomy (~30s)
-python3 scripts/p0b_conformal_prediction.py
-
-# Innovation 4: AL baseline significance (~10s)
-python3 scripts/task2_baseline_significance.py
-python3 scripts/stats_validation.py
-
-# Innovation 5: Master validation table (~5s)
-python3 scripts/build_validated_master.py
+python scripts/reproduce_model_metrics.py
+python scripts/audit_frozen_acquisition.py
+python scripts/reproduce_statistics.py
+python scripts/reproduce_scscc2_summary.py
+python scripts/reproduce_kinetics.py
+python scripts/generate_vector_figures.py
+python scripts/validate_release.py
 ```
 
----
+To regenerate the 54-descriptor table from SMILES before running the analyses:
 
-## Data Authenticity
+```bash
+python scripts/compute_rdkit_features.py
+python scripts/build_model_input.py
+```
 
-All quantum chemistry results were parsed from raw Turbomole ricc2 output files with 5-decimal precision. Key cross-checks:
+The XGBoost predictions committed with the paper were generated with XGBoost 2.x. Minor floating-point drift can occur across library or platform versions; `validate_release.py` checks the published rounded values and cohort identities.
 
-| Molecule | ADC(2) DEST (eV) | SCS-CC2 DEST (eV) | Sign Agree | DDEST (eV) |
-|----------|-------------------|---------------------|------------|------------|
-| Hz_DMAC1_NPh21_CF31 | -0.12034 | -0.22033 | Yes | 0.100 |
-| Hz_NPh22_SO2Ph1 | -0.09532 | -0.21444 | Yes | 0.119 |
-| Hz_POZ1_NPh21_CF31 | -0.00971 | -0.16557 | Yes | 0.156 |
-| Hz_NH23 | -0.38346 | -0.55787 | Yes | 0.174 |
+`selected_candidates_16.csv` is the immutable decision record frozen on 18 April 2026. The original serialized ten-model ensemble and the complete 136-molecule prediction snapshot were not retained, so an exact historical rerank cannot be reconstructed from model objects. `train_acquisition_ensemble.py` implements the submitted algorithm and writes a clearly labelled new retraining run without overwriting the frozen record; `audit_frozen_acquisition.py` verifies the historical record, sequential bucket allocation, and its relationship to the 15 completed prospective calculations. This distinction prevents a later software rerun from being misrepresented as the original prospective decision.
 
-Raw ricc2 output files are available upon request.
+## Data and scope
 
----
+The processed tables are included to reproduce the reported analyses; commercial quantum-chemistry executables and very large raw output trees are not redistributed. Geometry provenance for the 13-molecule SCS-CC2 audit is recorded in the cross-check table. See `DATA_LICENSE.md` for third-party data attribution and reuse notes.
 
-## License
+## License and citation
 
-MIT
-
-## Citation
-
-[Will be added upon publication]
+Code is released under the MIT License. Cite the associated manuscript and the Pollice et al. source dataset when reusing the historical labels. A machine-readable citation record is provided in `CITATION.cff`.

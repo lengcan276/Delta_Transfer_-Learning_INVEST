@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this software repository."
+title: "Code and data for model-guided discovery of inverted singlet-triplet molecules"
+type: software
+authors:
+  - family-names: Leng
+    given-names: Can
+  - family-names: Si
+    given-names: Yubing
+repository-code: "https://github.com/lengcan276/Delta_Transfer_-Learning_INVEST"
+date-released: 2026-08-28
+license: MIT
+preferred-citation:
+  type: article
+  title: "Model-Guided Discovery of Inverted Singlet-Triplet Molecules through Source-Informed Learning and Correlated-Wavefunction Evaluation"
+  authors:
+    - family-names: Leng
+      given-names: Can
+    - family-names: Si
+      given-names: Yubing
+  year: 2026
