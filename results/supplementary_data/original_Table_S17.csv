@@ -1,0 +1,4 @@
+﻿Quantity,Estimate,95% interval,Unit / denominator
+Prospective fraction,7/15,0.248–0.699,15 selected molecules
+Final-cohort fraction,13/35,0.232–0.537,35 assessed molecules
+Mean absolute ADC(2)/SCS-CC2 difference,109.84,84.29–135.18,meV; 13 pairs

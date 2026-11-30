@@ -1,0 +1,5 @@
+﻿Model,Data basis / analysis set,MAE (meV),RMSE (meV),Sign accuracy,Spearman ρ,Neg-gap recall / precision
+"Target-only (50 trees, depth 2)",33 target analysis set,53.5,65.9,84.8% (28/33),+0.75,63.6% / 87.5%
+"Target-only (200 trees, depth 4)",33 target analysis set,58.9,74.6,75.8% (25/33),+0.69,63.6% / 63.6%
+Source-only prior (no target-domain correction),446 source labels,145.7,177.7,33.3% (11/33),−0.16,100.0% / 33.3%
+Residual Δ-transfer (this work),446 source labels + 33 target analysis set,52.1,66.9,78.8% (26/33),+0.75,54.5% / 75.0%

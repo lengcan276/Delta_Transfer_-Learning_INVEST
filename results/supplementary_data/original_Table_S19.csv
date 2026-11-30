@@ -1,0 +1,14 @@
+﻿Molecule,Geometry source,Geometry batch,Gradient norm,Atoms,ADC(2) gap (eV),SCS-CC2 S1 (eV),SCS-CC2 T1 (eV),SCS-CC2 gap (eV),Sign retained,ADC(2) singlet roots,ADC(2) triplet roots,Convergence status
+Hz_NH23,Initial GFN2-xTB,Initial,0.00076,22,-0.38346,3.99317,4.55104,-0.55787,Yes,5,3,Complete SCS-CC2 energies recorded
+Hz_DMAC1_NPh21_CF31,Initial GFN2-xTB,Initial,0.00042,70,-0.12034,3.46991,3.69024,-0.22033,Yes,5,3,complete
+Hz_NPh22_SO2Ph1,Initial GFN2-xTB,Initial,0.00048,73,-0.09532,3.47724,3.69168,-0.21444,Yes,5,3,complete
+Hz_POZ1_NPh21_CF31,Initial GFN2-xTB,Initial,6.6e-05,62,-0.00971,3.46277,3.62834,-0.16557,Yes,5,3,complete
+Hz_NEt22_CF31,Reoptimized GFN2-xTB,Reoptimized,0.00015,47,-0.03593,3.67894,3.79007,-0.11113,Yes,5,3,Complete SCS-CC2 energies recorded
+Hz_DMAC2_SO2Ph1,Reoptimized GFN2-xTB,Reoptimized,8.2e-05,87,-0.03205,3.47798,3.70377,-0.22579,Yes,5,3,complete
+Hz_NH22_SO2Ph1,Reoptimized GFN2-xTB,Reoptimized,0.00012,33,-0.064,3.6036,3.76704,-0.16344,Yes,5,3,Complete SCS-CC2 energies recorded
+Hz_DMAC1_NPh21_SO2Ph1,Reoptimized GFN2-xTB,Reoptimized,6.3e-05,80,-0.066,3.47411,3.68269,-0.20858,Yes,5,3,Complete SCS-CC2 energies recorded
+Hz_Cz1_NPh21_CF31,Reoptimized GFN2-xTB,Reoptimized,7.1e-05,61,-0.136,3.40203,3.63948,-0.23745,Yes,5,3,Complete SCS-CC2 energies recorded
+Hz_NPh23,Reoptimized GFN2-xTB,Reoptimized,5.6e-05,82,-0.123,3.63616,3.86746,-0.2313,Yes,2,3,complete
+Hz_NPh21_Cz2,Reoptimized GFN2-xTB,Reoptimized,8.3e-05,78,-0.119,3.55742,3.68651,-0.12909,Yes,10,3,complete
+Hz_NEt21_NPh22,Reoptimized GFN2-xTB,Reoptimized,0.00014,74,-0.089,3.75133,3.90595,-0.15462,Yes,5,3,Complete SCS-CC2 energies recorded
+Hz_NPh22_CN1,Reoptimized GFN2-xTB,Reoptimized,8.1e-05,61,-0.054,3.33146,3.4676,-0.13614,Yes,5,3,Complete SCS-CC2 energies recorded

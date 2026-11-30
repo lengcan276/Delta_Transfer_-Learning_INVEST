@@ -1,0 +1,5 @@
+﻿CAS n,State,Wavefunction overlap,Transition-density similarity,Similarity group
+10,S1,0.603,0.783,< 0.80
+10,T1,0.647,0.824,≥ 0.80
+12,S1,0.589,0.767,< 0.80
+12,T1,0.629,0.799,< 0.80

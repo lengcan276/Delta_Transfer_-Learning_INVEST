@@ -1,0 +1,9 @@
+﻿Set,Molecules,Role,Evaluation,Source
+Source domain,446,Historical prior,Training,ADC(2)/cc-pVDZ
+initial target,19,Initial target labels for pooled acquisition and retrospective evaluation,Acquisition-model training; subsequent retrospective LOO-CV,RI-ADC(2)/def2-SVP
+Acquisition set,15,Prospective query,Prospective evaluation of selected molecules; subsequent retrospective LOO-CV,RI-ADC(2)/def2-SVP; 15 of the 16 selected molecules
+Post-acquisition RI-ADC(2) labeled pool,34,Primary retrospective gap-regression set,/,19 + 15
+33-molecule exclusion-sensitivity subset,33,Exclusion-sensitivity analysis,LOO-CV,19 + 14; Hz_NH23 excluded from ML analysis
+Scaffold-resolved acquisition analysis set,15,Scaffold-resolved acquisition analysis,Fisher exact test,All 15 prospective acquisitions
+Final evaluation cohort,35,Correlated-wavefunction sign-level classification,/,"34 + Hz_NPh23 (one of 16 selected molecules, evaluated after the prospective round)"
+SCS-CC2 cross-check subset,13,gap-sign comparison,/,SCS-CC2/def2-SVP

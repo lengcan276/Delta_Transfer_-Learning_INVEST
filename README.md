@@ -1,6 +1,6 @@
 # Model-Guided Screening Reveals Distinct Structural Responses of Singlet–Triplet Gaps and Spin–Orbit Coupling in Heptazines
 
-Code and retained data for the manuscript by Can Leng and Yubing Si. This release is aligned with the 29 November 2026 manuscript and SI; repository revision date: 30 November 2026. The submission version is tagged `submission-20261130`.
+Code and retained data for the manuscript by Can Leng and Yubing Si. This release is aligned with the 29 November 2026 manuscript and SI; repository revision date: 30 November 2026. The original November release is tagged `submission-20261130`. The compact 12-table SI and its complete supplementary records are tagged `submission-20261130-si-compact`; see [Supplementary Data](results/supplementary_data/README.md).
 
 ## Study scope and calculation provenance
 

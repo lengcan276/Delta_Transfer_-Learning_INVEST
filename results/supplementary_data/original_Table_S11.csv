@@ -1,0 +1,12 @@
+﻿Geometry,Spin,QD rank,Reference root,Weight
+NH23_eq,3,0,0,98.589%
+NH23_eq,3,0,1,1.114%
+NH23_eq,1,1,1,98.959%
+NPh2_TDA_S1,3,0,0,71.160%
+NPh2_TDA_S1,3,0,1,28.824%
+NPh2_TDA_S1,1,1,1,6.780%
+NPh2_TDA_S1,1,1,2,93.219%
+NPh2_Gaussian_S1,3,0,0,72.840%
+NPh2_Gaussian_S1,3,0,1,27.143%
+NPh2_Gaussian_S1,1,1,1,7.188%
+NPh2_Gaussian_S1,1,1,2,92.812%

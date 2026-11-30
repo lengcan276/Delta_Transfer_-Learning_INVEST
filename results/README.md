@@ -12,3 +12,5 @@
 `dataset_membership.csv` explicitly distinguishes 34 primary ML members, 33 post hoc sensitivity members, the 35-member final cohort and legacy kinetic membership.
 
 The original serialized acquisition ensemble and complete 136-candidate prediction snapshot were not retained. A new retraining run cannot reproduce the historical decision from original model objects. The frozen list and completed outcomes remain auditable.
+
+The compact SI contains 12 printed comparison tables. `supplementary_data/` preserves all 30 original tables as CSV plus their original OOXML, concise membership, complete scans and unrounded endpoint decomposition. The former table numbers survive only in archive filenames; the manifest maps printed and archived material.

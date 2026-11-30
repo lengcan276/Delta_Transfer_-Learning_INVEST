@@ -1,0 +1,290 @@
+{
+  "source_SI_sha256": "11ec406eea1603657d5d7b0a30d5662924fda3835f1e6760f1dc3cfde0faabe5",
+  "original_tables": {
+    "1": {
+      "file": "original_Table_S01.csv",
+      "rows": 9,
+      "columns": 5,
+      "sha256": "4e221b9065ea94b48316e125cc923ae5a088bf80308bb9de129c730dcdd53ba9",
+      "caption": "Table S1. Dataset composition and analytical roles. Source labels use ADC(2)/cc-pVDZ; target labels use RI-ADC(2)/def2-SVP. The fifteen prospective calculations expand the initial target set to thirty-four molecules. Hz_NH23 is retained in this complete set and the final cohort; its effect on the 33-molecule exclusion-sensitivity comparison is reported in Table S3. Hz_NPh23 was one of the four molecules selected by the optical-score criterion and was evaluated after the prospective round, bringing the final cohort to thirty-five."
+    },
+    "2": {
+      "file": "original_Table_S02.csv",
+      "rows": 36,
+      "columns": 10,
+      "sha256": "af638a947fd000b35c2aa18ce148dd65e57124224d09bbcbe25c76895a3f3f60",
+      "caption": "Table S2. Membership and analytical role of all initial target, acquisition, post-acquisition machine-learning, and final evaluation molecules."
+    },
+    "3": {
+      "file": "original_Table_S03.csv",
+      "rows": 5,
+      "columns": 7,
+      "sha256": "f30673d174677a5551479cfeefb29e7c9f371341b1fc0bd35c94365045cff536",
+      "caption": "Table S3. Primary 34-molecule retrospective evaluation and 33-molecule exclusion-sensitivity analysis. All target-trained models were evaluated using the same molecular representation and leave-one-out splits. The source model was held fixed in the source-only and Δ-transfer analyses. Model-specific hyperparameters are listed in Table S5 and the model labels below. The residual model additionally uses the source prediction as an input. The 34-molecule dataset includes Hz_NH23; the 33-molecule sensitivity subset excludes Hz_NH23 following an outcome-based outlier assessment. Mean absolute error (MAE) is in meV. Residual-model root-mean-square error (RMSE) is 114.9 meV for n = 34 and 66.9 meV for n = 33."
+    },
+    "4": {
+      "file": "original_Table_S04.csv",
+      "rows": 5,
+      "columns": 7,
+      "sha256": "64fbc791fa48a3099a3e2be79a67dcfe2563d71b27e6d26e360889f31e06a3af",
+      "caption": "Table S4. Retrospective model comparison for the 33-molecule exclusion-sensitivity subset. Models use identical target folds and 54 base descriptors; the residual model additionally uses the source prediction. Each fold supplies 32 target labels for fitting. The fingerprint principal-component basis uses the assembled feature dataset, giving a transductive comparison. MAE and RMSE are in meV. Primary evaluation uses all 34 molecules (Table S3)."
+    },
+    "5": {
+      "file": "original_Table_S05.csv",
+      "rows": 7,
+      "columns": 3,
+      "sha256": "be2d4f97abc5adf31aabf9baa2a20a40514e1053f28ab7ccea95a89a0323ba12",
+      "caption": "Table S5. Feature definitions and model parameters used for source-to-target transfer and pooled acquisition. The prospective subset of these settings is summarized in Figure 2a."
+    },
+    "6": {
+      "file": "original_Table_S06.csv",
+      "rows": 43,
+      "columns": 6,
+      "sha256": "11e377c082d3fc3053b4b265bfcb59d96685e924f522a03058b71594d753f019",
+      "caption": "Table S6. Local lowest-state gaps at twenty-one structural geometries, in eV. The dimensionless coefficient a specifies the signed mode displacement; Table S7 gives the corresponding mass-weighted Q values. NH2 45° and 75° have TDA SOC calculations only. The additional nine-point CAS12 SOC series and its directly associated energies appear in Table S26."
+    },
+    "7": {
+      "file": "original_Table_S07.csv",
+      "rows": 27,
+      "columns": 5,
+      "sha256": "42c0fb79288faf541e820db6c3b28c35ee1afe73ec9b1fa5320064c67594b466",
+      "caption": "Table S7. TDA SOC and adjacent-coordinate amplitude overlaps. Mode paths follow increasing Q; the equilibrium/mode-frame-zero comparison is listed separately. SOC is in cm−1, Q in (amu)½ Å, and overlaps are dimensionless. “Start” denotes the first point. Overlaps refer to TDA amplitudes."
+    },
+    "8": {
+      "file": "original_Table_S08.csv",
+      "rows": 7,
+      "columns": 6,
+      "sha256": "5de109e5ca29f28ea801bc4c6bb3de5f7b1ff9d1823e56c2fdf446bd7dfc7d8c",
+      "caption": "Table S8. Frozen-orbital CASCI reference comparisons. Energy deviations are maximum relative-root differences from the associated ORCA RI-CASSCF spectra, in meV. S1/T1 assignments use transition-density similarity with TDA states. Geometries and orbitals match the corresponding scan-energy calculations. Endpoint overlaps appear in Table S9."
+    },
+    "9": {
+      "file": "original_Table_S09.csv",
+      "rows": 5,
+      "columns": 5,
+      "sha256": "9636dc05c70568ea81cae2ff656efda4af1ac5f0ce51d67d1f3289dcc6cce575",
+      "caption": "Table S9. Reference-CASCI overlaps between NH2 60° and 90°. Full wavefunction overlaps include inactive determinants. Transition-density similarities are grouped relative to 0.80 to characterize changes in reference-state character; values refer to CASCI rather than NEVPT2 wavefunctions."
+    },
+    "10": {
+      "file": "original_Table_S10.csv",
+      "rows": 9,
+      "columns": 6,
+      "sha256": "184333f3235e9b08401c28ad61dd6ee2ec4a3d84b84eb2a38772b59d09e4a80d",
+      "caption": "Table S10. Reference-state correspondence along the Hz_NH23 coordinates. Segments 1–4 connect a = −0.50→−0.25, −0.25→0, 0→+0.25, and +0.25→+0.50. Values refer to reference-CASCI states and are dimensionless. Opposite-start equilibrium references were used for the inner mode-6 comparisons. Reference overlaps and transition-density similarities are plotted in Figure 5d and Figure S10, respectively."
+    },
+    "11": {
+      "file": "original_Table_S11.csv",
+      "rows": 12,
+      "columns": 5,
+      "sha256": "508e0529732e37163e3ecada83d165bebe9e7346243c451e4b6f5f0aafa24672",
+      "caption": "Table S11. Approximate QD reference weights reconstructed from rounded effective Hamiltonians after Van Vleck symmetrization. Terms below 1% are omitted. For the nine-point series, the reconstructed SOC norms differ from native values by 0.000257–0.001402 cm−1."
+    },
+    "12": {
+      "file": "original_Table_S12.csv",
+      "rows": 17,
+      "columns": 7,
+      "sha256": "a4eea26bac357ab5ebf934fa6aa370ffd7b33ce4e0bcdeff423eb930a5c76cf8",
+      "caption": "Table S12. SC-NEVPT2 excitation-class contributions to the NH2 60°→90° differential correction. Δδ is the change in (S1 correction − T1 correction). Unrounded class sums agree with the total differential change within 5 × 10−8 meV; the tabulated values are rounded. Classes denote program-defined contraction sectors."
+    },
+    "13": {
+      "file": "original_Table_S13.csv",
+      "rows": 49,
+      "columns": 5,
+      "sha256": "1b5356094e9399142d279dc14c55b01c9dd7cc6f5e02f284b717b5bccd726b12",
+      "caption": "Table S13. Two largest printed CASSCF configuration entries per selected state at the NH2 endpoints and NPh2 benchmarks. Occupation strings follow the local active-orbital order for each geometry."
+    },
+    "14": {
+      "file": "original_Table_S14.csv",
+      "rows": 7,
+      "columns": 3,
+      "sha256": "8d6a25800d146556a4257f29d1758ee142b08eb27a516e7f044fa2e815522447",
+      "caption": "Table S14. Final state-averaged CASSCF orbital occupations in the locally optimized active orbitals. Values describe the chosen state-averaging window at each geometry."
+    },
+    "15": {
+      "file": "original_Table_S15.csv",
+      "rows": 11,
+      "columns": 5,
+      "sha256": "fbc6f166edbe9098999ffd3bc49ac00bd4f10a31b4e5c5c83c73e2ae0bf116a2",
+      "caption": "Table S15. Density topology at ten geometries. Reference, S1, and T1 denote the RKS reference and spin-summed unrelaxed TDA densities at fixed geometry. Contact counts cover candidate noncovalent H···N/O/F paths. Nuclear/bond/ring/cage counts are identical across the three densities at each geometry and satisfy the alternating-count relation of one."
+    },
+    "16": {
+      "file": "original_Table_S16.csv",
+      "rows": 10,
+      "columns": 6,
+      "sha256": "6453b6f1720d2b6b2b406f40a0f0eaf1a2f9471123ffb7d0787fdaca56a8f2f6",
+      "caption": "Table S16. NPh2/SO2Ph contact geometry and S1 QTAIM properties. H49···N22 and H54···N7 belong to the rotating donor; H64···N24 belongs to the unrotated donor. Angles are C–H···N angles. A dash denotes absence of the corresponding path. SOC values at 0°, 45°, and 90° are 0.0484, 0.0446, and 0.0353 cm−1. Indices follow the original coordinates."
+    },
+    "17": {
+      "file": "original_Table_S17.csv",
+      "rows": 4,
+      "columns": 4,
+      "sha256": "31d371e20c742dc52e88d0b2fde0d3190f272660d1f9c994c960e080cf7fcbf7",
+      "caption": "Table S17. Descriptive intervals for the selected screening cohort and paired gap differences. Bootstrap intervals are percentile 95% intervals; fractions use Wilson 95% intervals. Nine ADC(2)/SCS-CC2 pairs also differ in geometry. Primary 34-molecule model errors are reported in Table S3. The 13-pair difference includes both method and geometry effects."
+    },
+    "18": {
+      "file": "original_Table_S18.csv",
+      "rows": 6,
+      "columns": 4,
+      "sha256": "97584ebe307d245578fbc2bf422d475a6e1d32b2338f2442c96c92fac71a6051",
+      "caption": "Table S18. Outcomes by sequential acquisition criterion. Hz_NPh23 was one of the four molecules selected by the optical-score criterion and was evaluated after the prospective round; it is classified as dark negative-gap. Counts describe the criterion groups within the sequential selection. The selected, prospective, and later counts are visualized in Figure 2d."
+    },
+    "19": {
+      "file": "original_Table_S19.csv",
+      "rows": 14,
+      "columns": 13,
+      "sha256": "ecc491fed6ca19235ab1094a1bac661a0a1df83197a078f15d989507b9bf2b22",
+      "caption": "Table S19. Geometry provenance and SCS-CC2 sign-consistency results for the 13 shortlisted candidates. The initial and reoptimized geometry sets use converged gas-phase GFN2-xTB geometries from xtb 6.7.1. Gradient norms are in atomic units (Eh/a0). For the nine reoptimized-geometry molecules, the archived ADC(2) and SCS-CC2 values use different geometries, so their differences combine method and geometry effects. The internal ADC(2) and SCS-CC2 steps use identical coordinates in the two workflows with complete original output pairs (Table S21). The paired values and geometry categories are visualized in Figure 3c."
+    },
+    "20": {
+      "file": "original_Table_S20.csv",
+      "rows": 13,
+      "columns": 3,
+      "sha256": "7832d0f8c1dfdb563dc6ad9449971ef46a3de1489f66989ba30650d6bcceb275",
+      "caption": "Table S20. Screening gaps and SOC for twelve candidates with coupling calculations. Gaps are from SCS-CC2, and SOC values refer to the screening S1 geometries. The donor–acceptor matrix and rigid scans use separately defined geometries (Table S22 and Figure S12). Figure 3d compares these values with the paired gaps in Figure 3c; screening SOC is unavailable for Hz_NPh23."
+    },
+    "21": {
+      "file": "original_Table_S21.csv",
+      "rows": 3,
+      "columns": 5,
+      "sha256": "13628ba2d09aa4b734b435e8444120456240deadf410f2c7aa811bed567a2b2e",
+      "caption": "Table S21. Same-geometry method differences for the two candidates with complete original output pairs. ADC(2) and SCS-CC2 use identical coordinates. δtotal = δmethod + δgeometry, with δgeometry equal to zero at the reported precision. For the other eleven candidates, the available summaries give total differences only."
+    },
+    "22": {
+      "file": "original_Table_S22.csv",
+      "rows": 7,
+      "columns": 4,
+      "sha256": "2cf1ae07aecaa1c067ad24a70e01017e5e85b7749c742922481875af3b0d5373",
+      "caption": "Table S22. Six-molecule donor–acceptor SOC matrix. Values are in cm−1 for local energy-ordered TDA S1/T1 pairs at the selected S0- and TDA-S1-optimized conformers. These values are plotted in Figure 4a."
+    },
+    "23": {
+      "file": "original_Table_S23.csv",
+      "rows": 13,
+      "columns": 5,
+      "sha256": "079eeda919a6394e8c3f749c38839e25d9e2ae4064656a1ec2826f2803bbaac8",
+      "caption": "Table S23. Geometry parameters for twelve matrix conformers. Core root-mean-square (RMS) deviation uses the least-squares plane of thirteen core C/N atoms; donor angle is the acute angle between donor and core planes. Nitrogen height is the distance to its three-neighbor plane. Atom-indexed dihedrals and angle-sum deficits are supplied in CSV files. The optimized conformers include simultaneous changes in these descriptors. Core RMS, donor angles, and C–N ranges are displayed in Figure 4c–e."
+    },
+    "24": {
+      "file": "original_Table_S24.csv",
+      "rows": 13,
+      "columns": 5,
+      "sha256": "7082013bd5db9b81876861152afe96107d4db9b7d16499f1c45ce676916614e3",
+      "caption": "Table S24. Leading TDA configurations in both spin sectors of twelve conformers. Labels are occupied-to-virtual orbital indices local to each calculation. The first state in the triplet block is T1; the preceding five states belong to the singlet block. The leading S1 and T1 weights are compared in Figure 4f."
+    },
+    "25": {
+      "file": "original_Table_S25.csv",
+      "rows": 13,
+      "columns": 5,
+      "sha256": "c107f5dce13330cf7f10be4a962d90221b70c8d645cd2535d7c6e39ffb0b1f10",
+      "caption": "Table S25. Cartesian SOC components in cm−1. Real parts are zero to printed precision; complete complex components are archived. Norms combine all three components. Molecular frames are not aligned, so component directions are not interpreted across conformers. The component norms reproduce the scalar SOC matrix in Figure 4a."
+    },
+    "26": {
+      "file": "original_Table_S26.csv",
+      "rows": 10,
+      "columns": 6,
+      "sha256": "b160b85643ca30f4a6d28bc4ed4f03674bb810fd578f60473d4b25ed0116f17c",
+      "caption": "Table S26. Matched-output CAS12 energies and SOC along the Hz_NH23 coordinates. Gaps are in meV and SOC norms are in cm−1. QD and reference SOC values use the same spin-projection norm. Absolute energies are supplied in the data archive. These data underlie Figures 5b, 5c and S11."
+    },
+    "27": {
+      "file": "original_Table_S27.csv",
+      "rows": 4,
+      "columns": 5,
+      "sha256": "ea854157fcaeaada0f5db2243da4e13af94f27e989470788a317f1d4649e8a84",
+      "caption": "Table S27. CAS(12,12) reference and correlation contributions at selected geometries, in eV. The differential correction is the SC-NEVPT2 gap minus the CASSCF gap. Reference-CASCI endpoint overlaps are reported in Table S9. Figure 6b shows the NH2 endpoints; Figure 6c adds the CAS(10,10) partition from the endpoint calculations. These 7S/6T scan comparisons are distinct from the 3S/3T benchmark in Figure 6d."
+    },
+    "28": {
+      "file": "original_Table_S28.csv",
+      "rows": 3,
+      "columns": 4,
+      "sha256": "37daeb74b4759566083b2e6f2a21511feb56977be5bffd22042cdeb657e6cf98",
+      "caption": "Table S28. NPh2 45° state-average-window comparisons, including common-seed restarts with CASSCF orbital optimization. Native QD gaps and window-associated differences are in meV. The original-window S1 and T1 reference-CASCI overlaps are 0.987968 and 0.989727; their transition-density similarities are 0.995566 and 0.997221. The comparison includes both the state-window change and orbital reoptimization."
+    },
+    "29": {
+      "file": "original_Table_S29.csv",
+      "rows": 25,
+      "columns": 6,
+      "sha256": "4c1327302aa88392b2d52f2cfcad60e718ff61be97532baa322926081e7ce1d2",
+      "caption": "Table S29. Energy-ordered multireference gaps at two S1 geometries of the matched donor pair, in eV. The benchmark averages three singlets and three triplets. SC total energies are printed to six decimal places in hartree; reported gaps use the full-precision reference energies and detailed correlation corrections. ORCA output root labels are zero-based; the lowest excited states are selected by energy separately for each method. “TDA” and “Gaussian” identify the geometry protocols."
+    },
+    "30": {
+      "file": "original_Table_S30.csv",
+      "rows": 31,
+      "columns": 5,
+      "sha256": "4357c3e7cf38df5d95fbbe937765e1a49843d434bbd8c091cb567d676cb0c869",
+      "caption": "Table S30. Excited levels at both benchmark geometries. The Gaussian-S1 subset underlies Figure S14. Energies are relative to the ground singlet of the same method. Rows are ordered by energy within each method and multiplicity; output root labels retain the program-assigned indices. The TDA-S1 subset is used in Figure 6d; its local lowest gap is obtained from the minimum excited singlet and minimum triplet at each method."
+    }
+  },
+  "new_tables": {
+    "1": {
+      "title": "Model specifications",
+      "source": 5
+    },
+    "2": {
+      "title": "Retrospective model comparison",
+      "source": 3
+    },
+    "3": {
+      "title": "Outcomes of sequential acquisition",
+      "source": 18
+    },
+    "4": {
+      "title": "Screening gaps, geometry relationships, and SOC",
+      "source": 19
+    },
+    "5": {
+      "title": "Geometry, SOC, and leading excitation weights",
+      "source": 23
+    },
+    "6": {
+      "title": "Matched energies and SOC along local distortions",
+      "source": 26
+    },
+    "7": {
+      "title": "Reference-state correspondence",
+      "source": 9
+    },
+    "8": {
+      "title": "CAS(12,12) gaps and TDA SOC along donor torsions",
+      "source": 6
+    },
+    "9": {
+      "title": "Reference and differential-correlation contributions",
+      "source": 27
+    },
+    "10": {
+      "title": "State-average-window sensitivity at NPh2 45°",
+      "source": 28
+    },
+    "11": {
+      "title": "Benchmark gaps and QD reference compositions",
+      "source": 29
+    },
+    "12": {
+      "title": "Contact geometry and QTAIM properties",
+      "source": 16
+    }
+  },
+  "original_table_count": 30,
+  "printed_table_count": 12,
+  "membership_counts": {
+    "initial": 19,
+    "prospective": 15,
+    "later": 1
+  },
+  "endpoint_change_unrounded": [
+    {
+      "CAS": 10,
+      "reference_change_meV": -121.2078717820793,
+      "differential_SC_change_meV": -189.8570506506029,
+      "SC_gap_change_meV": -311.0649224326822,
+      "QD_gap_change_meV": -348.05037593094295,
+      "fraction_percent": 61.03454197465483
+    },
+    {
+      "CAS": 12,
+      "reference_change_meV": -42.39448909155302,
+      "differential_SC_change_meV": -371.4760451079206,
+      "SC_gap_change_meV": -413.87053419947364,
+      "QD_gap_change_meV": -391.15912709222295,
+      "fraction_percent": 89.7565819288019
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿Molecule / geometry,S1 leading excitation,Weight,T1 leading excitation,Weight
+Hz_NH22_CF31 / S0,67a -> 68a,0.9091,67a -> 68a,0.9312
+Hz_NH22_CF31 / TDA_S1,67a -> 68a,0.9277,67a -> 68a,0.9417
+Hz_NH22_SO2Ph1 / S0,87a -> 88a,0.8953,87a -> 88a,0.9293
+Hz_NH22_SO2Ph1 / TDA_S1,87a -> 88a,0.8954,87a -> 88a,0.9368
+Hz_NEt22_SO2Ph1 / S0,119a -> 120a,0.8753,119a -> 120a,0.8255
+Hz_NEt22_SO2Ph1 / TDA_S1,119a -> 120a,0.8871,119a -> 120a,0.7396
+Hz_NPh22_SO2Ph1 / S0,167a -> 168a,0.9349,167a -> 168a,0.5407
+Hz_NPh22_SO2Ph1 / TDA_S1,167a -> 168a,0.9819,167a -> 168a,0.9787
+Hz_NPh22_CF31 / S0,147a -> 148a,0.9333,147a -> 148a,0.5150
+Hz_NPh22_CF31 / TDA_S1,147a -> 148a,0.9808,147a -> 148a,0.9773
+Hz_NEt22_CF31 / S0,99a -> 100a,0.8946,99a -> 100a,0.8477
+Hz_NEt22_CF31 / TDA_S1,99a -> 100a,0.8877,99a -> 100a,0.7421
