@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproduce the four-model n=33 comparison and n=34 sensitivity analysis."""
+"""Reproduce primary n=34 and post hoc n=33 exclusion-sensitivity results."""
 
 from pathlib import Path
 import warnings

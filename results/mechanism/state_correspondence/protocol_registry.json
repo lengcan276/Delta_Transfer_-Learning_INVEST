@@ -1,0 +1,32 @@
+{
+  "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7": {
+    "input_text": "! def2-SVP def2/J def2-SVP/C RIJCOSX DefGrid3 TightSCF MOREAD TRAH KeepDens\n%moinp \"seed.gbw\"\n%pal nprocs 16 end\n%maxcore 2500\n%casscf\n NEl 10\n NOrb 10\n Mult 1,3\n NRoots 7,6\n BWeight 1,1\n MaxIter 120\n ETol 1e-8\n TrafoStep RI\n PTMethod SC_NEVPT2\n PTSettings\n  QDType QD_VanVleck\n  PrintLevel 2\n end\nend\n* xyzfile 0 1 geometry.xyz\n",
+    "input_source": "/volume/home/leng057326/INVEST/calculations/orca_c72_scan23_recovery_20261113/NPh2_theta090/cas10-result-107212/files/cas10.inp",
+    "program_version": "6.0.1",
+    "raw_protocol_definition": "Exact archived input; implicit settings quoted from output in validation records",
+    "spin_block_weights": {
+      "singlet": 0.5,
+      "triplet": 0.5
+    },
+    "root_weights": {
+      "singlet": "1/14",
+      "triplet": "1/12"
+    },
+    "QD_canonicalization": "canonical for each state"
+  },
+  "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087": {
+    "input_text": "! def2-SVP def2/J def2-SVP/C RIJCOSX DefGrid3 TightSCF MOREAD TRAH KeepDens\n%moinp \"seed.gbw\"\n%pal nprocs 16 end\n%maxcore 2500\n%casscf\n NEl 12\n NOrb 12\n Mult 1,3\n NRoots 7,6\n BWeight 1,1\n MaxIter 120\n ETol 1e-8\n TrafoStep RI\n PTMethod SC_NEVPT2\n PTSettings\n  QDType QD_VanVleck\n  PrintLevel 2\n end\nend\n* xyzfile 0 1 geometry.xyz\n",
+    "input_source": "/volume/home/leng057326/INVEST/calculations/orca_c72_scan23_recovery_20261113/NPh2_theta090/result-107211/files/cas12.inp",
+    "program_version": "6.0.1",
+    "raw_protocol_definition": "Exact archived input; implicit settings quoted from output in validation records",
+    "spin_block_weights": {
+      "singlet": 0.5,
+      "triplet": 0.5
+    },
+    "root_weights": {
+      "singlet": "1/14",
+      "triplet": "1/12"
+    },
+    "QD_canonicalization": "canonical for each state"
+  }
+}

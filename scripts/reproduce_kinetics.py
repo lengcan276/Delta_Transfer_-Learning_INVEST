@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recalculate the committed Marcus λsum rates from rounded table inputs."""
+"""Recalculate legacy exploratory Marcus 位sum rates from rounded table inputs."""
 
 from pathlib import Path
 import math

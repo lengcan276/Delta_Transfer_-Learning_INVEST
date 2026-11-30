@@ -1,0 +1,107 @@
+[
+  {
+    "point": "NH23_eq",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_eq.out",
+    "sha256": "fb7659b8ce87f36395c47aadea18b7319dade5621d861f052d8359dd879d8f35",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m06_m025",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_m025.out",
+    "sha256": "2c26512e72a901a926548d1c3b4c7f59a6c0ddba4538a7b9356e14db238ab710",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m06_m050",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_m050.out",
+    "sha256": "0aa096f85ffe4e8d048332dff187fb9b5bfcd6f0e6d8ac90c93db6462e4f493a",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m06_p025",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_p025.out",
+    "sha256": "57d43c326577bd9c225b3b822cddd1ddd7b8efcbba9ca95d66519c4cd93802e0",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m06_p050",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_p050.out",
+    "sha256": "fb6ee16fae30de550df91fec0e14c12257bbf4a0a32eaf332a1788a0a2406f8f",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m07_m025",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_m025.out",
+    "sha256": "0cdc6d5f25cd26f3ed9ffbe0354901fbc2e2d062d8e3b4389ca39f54e9cba269",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m07_m050",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_m050.out",
+    "sha256": "2b4e128591da6a7ddf07380790f93e24d673bcfd7ffdc9ac831039e6f507760c",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m07_p025",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_p025.out",
+    "sha256": "7ec3016155dccca7bbc6ace313e151d5b6e4064fec854d9e3ee518fe95edb84f",
+    "normal_termination": true
+  },
+  {
+    "point": "NH23_m07_p050",
+    "protocol": "CAS12_SOC_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_p050.out",
+    "sha256": "f98cca5ded8a23293a56f4f40d7f0fdae1fd201ba3678b7ec13f3d2f16b8993d",
+    "normal_termination": true
+  },
+  {
+    "point": "NH2_theta060_diagnostic",
+    "protocol": "CAS10_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS10\\cas10.out",
+    "sha256": "d4fa9d0765d06ca0d480e512c76ad8f04f74ac430149e5c00d98f5a8a31e77a0",
+    "normal_termination": true
+  },
+  {
+    "point": "NH2_theta060_diagnostic",
+    "protocol": "CAS12_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS12\\cas12.out",
+    "sha256": "6247ce23533af8eb41da7a3d80d66c90b8f402bf6efa56f4bd9ac7a0e781d28a",
+    "normal_termination": true
+  },
+  {
+    "point": "NH2_theta090_diagnostic",
+    "protocol": "CAS10_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS10\\cas10.out",
+    "sha256": "34176789f27a2d1188aeaca543d4e0f337344d3db46711d78b34b02482537b33",
+    "normal_termination": true
+  },
+  {
+    "point": "NH2_theta090_diagnostic",
+    "protocol": "CAS12_7S6T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS12\\cas12.out",
+    "sha256": "c1f4ca645db2dba518064f922580578e3b53031c73d45b375df7895f35a9e61a",
+    "normal_termination": true
+  },
+  {
+    "point": "NPh2_TDA_S1",
+    "protocol": "CAS12_3S3T",
+    "path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\hnu\\NPh2_benchmark\\04_sa_casscf_12_12_soc_qdnevpt2.out",
+    "sha256": "9acb245b5904bc2cd0e1012f08bb522ce3e70c01250148821e592a4329e2b727",
+    "normal_termination": true
+  },
+  {
+    "point": "NPh2_Gaussian_S1",
+    "protocol": "CAS12_3S3T",
+    "path": "E:\\v13\\INVEST-n13_latest\\deliverables\\screening_to_mechanism_20261126\\submission\\1127\\evidence\\multireference\\NPh2_G_Gaussian_S1_CAS12.out",
+    "sha256": "77c3eaa9e57e1dd4b32d62024f56f1d78c0964b2ad1e9d70e81ea6847780b955",
+    "normal_termination": true
+  }
+]

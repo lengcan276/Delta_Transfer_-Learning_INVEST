@@ -1,0 +1,37 @@
+[
+  {
+    "file": "NH23_m06_p050.out",
+    "remote": "/volume/home/leng057326/INVEST/supplements/coordinate_selective_validation_20261119/outer_soc_20261120/tasks/m06_p050/attempt01/result-111023/files/correlated_soc.out",
+    "sha256": "fb6ee16fae30de550df91fec0e14c12257bbf4a0a32eaf332a1788a0a2406f8f"
+  },
+  {
+    "file": "NH23_m06_m050.out",
+    "remote": "/volume/home/leng057326/INVEST/supplements/coordinate_selective_validation_20261119/outer_soc_20261120/tasks/m06_m050/attempt01/result-111024/files/correlated_soc.out",
+    "sha256": "0aa096f85ffe4e8d048332dff187fb9b5bfcd6f0e6d8ac90c93db6462e4f493a"
+  },
+  {
+    "file": "NH23_m07_p050.out",
+    "remote": "/volume/home/leng057326/INVEST/supplements/coordinate_selective_validation_20261119/outer_soc_20261120/tasks/m07_p050/attempt01/result-111025/files/correlated_soc.out",
+    "sha256": "f98cca5ded8a23293a56f4f40d7f0fdae1fd201ba3678b7ec13f3d2f16b8993d"
+  },
+  {
+    "file": "NH23_m07_m050.out",
+    "remote": "/volume/home/leng057326/INVEST/supplements/coordinate_selective_validation_20261119/outer_soc_20261120/tasks/m07_m050/attempt01/result-111046/files/correlated_soc.out",
+    "sha256": "2b4e128591da6a7ddf07380790f93e24d673bcfd7ffdc9ac831039e6f507760c"
+  },
+  {
+    "file": "branch_CASCI_overlap_CAS12.json",
+    "remote": "/volume/home/leng057326/INVEST/supplements/coordinate_selective_validation_20261119/branch_CASCI_overlap_CAS12.json",
+    "sha256": "9917b56fed678bedd070b48b2dcdfbc37b169d623b8d882dfefb6efc559f9f05"
+  },
+  {
+    "file": "branch_edge_overlap_CAS12_minus_to_plus.json",
+    "remote": "/volume/home/leng057326/INVEST/supplements/coordinate_selective_validation_20261119/branch_edge_overlap_CAS12_minus_to_plus.json",
+    "sha256": "7bd85613297aa50e8bb2533f222da2aac35c00ec8b9905415d585295153a845f"
+  },
+  {
+    "file": "branch_edge_overlap_CAS12_plus_to_minus.json",
+    "remote": "/volume/home/leng057326/INVEST/supplements/coordinate_selective_validation_20261119/branch_edge_overlap_CAS12_plus_to_minus.json",
+    "sha256": "0bd39588001be6baacf1ee73caf06105fc8968d91d3abb564b7f24023f7c2665"
+  }
+]

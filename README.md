@@ -1,22 +1,15 @@
-# Model-Guided Discovery of Inverted Singlet–Triplet Molecules
+# Model-Guided Screening Reveals Distinct Structural Responses of Singlet–Triplet Gaps and Spin–Orbit Coupling in Heptazines
 
-This repository contains the code, processed inputs, and machine-readable results for:
+Code and retained data for the manuscript by Can Leng and Yubing Si. This release is aligned with the 29 November 2026 manuscript and SI; repository revision date: 30 November 2026. The submission version is tagged `submission-20261130`.
 
-> **Model-Guided Discovery of Inverted Singlet–Triplet Molecules through Source-Informed Learning and Correlated-Wavefunction Evaluation**
-> Can Leng and Yubing Si
+## Study scope and calculation provenance
 
-The repository was rebuilt against the final submission files dated 27 August 2026. It intentionally excludes superseded analyses, draft manuscript files, raster figure duplicates, raw job-control files, and claims that are not present in the submitted paper.
+1. Retrospective Δ-transfer compares 446 historical ADC(2)/cc-pVDZ source labels with RI-ADC(2)/def2-SVP target labels.
+2. A separate pooled ten-member acquisition ensemble used the 446 source labels and 19 initial target labels to select calculations from the 155-member target library.
+3. RI-ADC(2)/def2-SVP provides the screening assignments; a targeted 13-member SCS-CC2/def2-SVP comparison tests sign consistency.
+4. Matched-coordinate multireference energies, structural scans, and reference-space SOC examine distinct structural responses of gaps and coupling. See [mechanism archive](results/mechanism/README.md).
 
-## What the study does
-
-The workflow combines four distinct components that should not be conflated:
-
-1. A **retrospective Δ-transfer analysis** tests whether 446 historical ADC(2)/cc-pVDZ labels can be adapted to RI-ADC(2)/def2-SVP target labels.
-2. An **independent pooled acquisition ensemble** uses the 446 historical labels plus 19 pre-acquisition target labels to prioritize expensive calculations in a 155-member library.
-3. **RI-ADC(2)/def2-SVP** establishes the primary target-domain electronic-state assignments; SCS-CC2/def2-SVP is a cross-method sign-consistency check for a targeted 13-molecule shortlist.
-4. A **Marcus-type analysis** provides mechanistic estimates of direct T1→S1 accessibility for 12 candidates with completed kinetic inputs.
-
-All electronic-structure calculations were performed in the gas phase. Low-level target calculations used TDA-TDDFT/PBE0/def2-SVP for S1 and unrestricted ΔSCF/PBE0/def2-SVP for T1 in ORCA 6.1.0. The raw low-level gaps were used without linear calibration. Correlated calculations used TURBOMOLE V8.0 with def2-SVP one-electron and auxiliary basis sets.
+Calculations describe gas-phase molecules. The early low-level scalar records use TDA-PBE0/def2-SVP singlets and unrestricted ΔSCF/PBE0/def2-SVP triplets (ORCA 6.1.0); their common energy reference and geometry pairing are unresolved and they are not uniformly defined vertical or adiabatic gaps. The acquisition regressors use molecular descriptors, not those gap scalars. TURBOMOLE `ricc2` supplied correlated screening results: retained headers identify version 7.5.1 for eight molecules, while versions for the remaining runs are unavailable. ORCA 6.0.1 supplied the multireference benchmarks. Geometry, state window, method and root ordering must be read with each dataset.
 
 ## Submission-aligned result accounting
 
@@ -34,69 +27,48 @@ These are targeted, model-selected cohorts. The scaffold contrasts are descripti
 
 ## Retrospective model results
 
-The prespecified post-acquisition ML analysis contains 33 target molecules; Hz_NH23 is excluded under the prespecified near-zero-oscillator-strength rule. A 34-molecule analysis including Hz_NH23 is provided as sensitivity analysis.
+The **primary analysis contains all 34 post-acquisition target molecules** (19 initial + 15 prospective). The **n = 33 analysis is a post hoc exclusion-sensitivity analysis** omitting Hz_NH23 after an outcome-based outlier assessment; it is not a prespecified oscillator-strength exclusion. The additional late Hz_NPh23 result belongs to the final 35-member electronic-structure cohort, not either ML cohort.
 
-| Model, n = 33 | MAE (meV) | RMSE (meV) | Sign accuracy | Spearman ρ |
+| Model, primary n = 34 | MAE (meV) | RMSE (meV) | Sign accuracy | Spearman ρ |
 |---|---:|---:|---:|---:|
-| Target-only, 50 trees/depth 2 | 53.5 | 65.9 | 84.8% | +0.75 |
-| Target-only, 200 trees/depth 4 | 58.9 | 74.6 | 75.8% | +0.69 |
-| Source-only, uncorrected | 145.7 | 177.7 | 33.3% | −0.16 |
-| Residual Δ-transfer | 52.1 | 66.9 | 78.8% | +0.75 |
+| Target-only (50 trees, depth 2) | 70.1 | 105.3 | 79.4% | +0.62 |
+| Target-only (200 trees, depth 4) | 71.5 | 106.0 | 73.5% | +0.66 |
+| Source-only, uncorrected | 150.5 | 183.0 | 35.3% | -0.15 |
+| Residual Delta-transfer | 73.6 | 114.9 | 76.5% | +0.60 |
 
-The comparable target-only and residual-correction errors do not establish superiority of Δ-transfer. The diagnostic result is that the uncorrected source prior transfers poorly, whereas target-domain correction restores useful ranking.
+The matching-capacity target-only model has lower MAE than residual Δ-transfer in the primary analysis. In the n = 33 sensitivity subset their MAEs are 53.5 and 52.1 meV, respectively. Both analyses show poor uncorrected source transfer; neither establishes general superiority of Δ-transfer. Committed numerical results are unchanged.
 
-## SCS-CC2 and kinetic interpretation
+## Features and reproducibility
 
-All 13 shortlisted candidates retained a negative ΔEST sign under SCS-CC2/def2-SVP. Their mean absolute ADC(2)–SCS-CC2 shift is **109.84 meV** (range **10.09–193.74 meV**). This is a targeted within-family sign-consistency audit, not an unbiased validation sample or a geometry-controlled estimate of method bias. No binomial confidence interval is reported for this shortlist.
+The 54-dimensional representation comprises 22 RDKit scalar descriptors and 32 principal components of radius-2, 2048-bit Morgan fingerprints. [Feature definitions and PCA provenance](data/FEATURES.md) list every scalar and the full **2,026-structure** unsupervised fitting catalog, including auxiliary unlabeled structures. The PCA representation is transductive. The supervised pre-acquisition labels remain **446 + 19**. Missing descriptors use −999; models and acquisition distances use unscaled descriptors.
 
-Marcus-type rates are mechanistic estimates, not quantitative rate predictions or a definitive candidate ranking. Nine of the 12 completed cases have non-positive λT components under the mixed protocol, and the repository retains the reported λ- and driving-force-sensitivity tables.
+The public feature script is byte-identical to the retained project script, and all 2,026 rows of the 54-feature table agree with the retained feature table to 1e−12. This establishes consistency with the retained table; it does not recover a missing serialized historical PCA object or exact historical package versions.
 
-## Repository map
-
-```text
-data/processed/
-  master_molecule_table.csv                 pre-acquisition catalog and labels
-  master_molecule_table_round1_updated.csv  post-round catalog used for ML evaluation
-  model_input_table.csv                     precomputed descriptor/model table
-results/model/                               n=33/n=34 predictions and metrics
-results/acquisition/                         selected 16 and completed prospective 15
-results/validation/                          final 35 and SCS-CC2 shortlist of 13
-results/kinetics/                            Marcus inputs, rates, and sensitivities
-scripts/                                     deterministic reproduction and audit code
-figures/                                     SVG-only figures generated from committed data
-```
-
-`data/processed/model_input_table.csv` contains the precomputed feature representation. The common ML representation is 54 descriptors: 22 RDKit descriptors and 32 PCA components of radius-2, 2048-bit Morgan fingerprints. The PCA basis was fitted once on the complete feature catalog without response labels, making the reported leave-one-out analysis transductive rather than strictly inductive. Missing values use the sentinel −999; features are not scaled. Acquisition distance is Euclidean distance in the raw 54-descriptor space and is therefore scale-sensitive.
-
-## Reproduction
-
-Create an environment from `requirements.txt`, then run:
+Install `requirements.txt`, then run:
 
 ```bash
+python scripts/build_dataset_membership.py
 python scripts/reproduce_model_metrics.py
 python scripts/audit_frozen_acquisition.py
 python scripts/reproduce_statistics.py
 python scripts/reproduce_scscc2_summary.py
-python scripts/reproduce_kinetics.py
-python scripts/generate_vector_figures.py
 python scripts/validate_release.py
+python scripts/validate_mechanism_archive.py
 ```
 
-To regenerate the 54-descriptor table from SMILES before running the analyses:
+`scripts/compute_rdkit_features.py` and `scripts/build_model_input.py` regenerate features from the catalog. A new fit can vary with library versions. `scripts/generate_vector_figures.py` generates repository overview figures, not all manuscript panels; `delta_transfer_n33.svg` is the exclusion-sensitivity view.
 
-```bash
-python scripts/compute_rdkit_features.py
-python scripts/build_model_input.py
-```
+The historical `selected_candidates_16.csv` is the frozen decision record. **The original serialized ten-model ensemble and the complete 136-candidate prediction snapshot were not retained.** Exact historical reranking cannot be independently reconstructed from those missing objects. `train_acquisition_ensemble.py` produces a separately named new training run; it cannot substitute for the historical record. The composite score only ordered the output after sequential membership selection and did not determine the selected membership.
 
-The XGBoost predictions committed with the paper were generated with XGBoost 2.x. Minor floating-point drift can occur across library or platform versions; `validate_release.py` checks the published rounded values and cohort identities.
+## Repository map and scope
 
-`selected_candidates_16.csv` is the immutable decision record frozen on 18 April 2026. The original serialized ten-model ensemble and the complete 136-molecule prediction snapshot were not retained, so an exact historical rerank cannot be reconstructed from model objects. `train_acquisition_ensemble.py` implements the submitted algorithm and writes a clearly labelled new retraining run without overwriting the frozen record; `audit_frozen_acquisition.py` verifies the historical record, sequential bucket allocation, and its relationship to the 15 completed prospective calculations. This distinction prevents a later software rerun from being misrepresented as the original prospective decision.
+- `data/processed/`: pre/post-acquisition catalogs and retained model input.
+- `results/model/`: both ML cohort metrics; n = 33 predictions are sensitivity results.
+- `results/acquisition/`: frozen 16 selections and 15 prospective outcomes.
+- `results/validation/`: final 35-member cohort and targeted SCS-CC2 comparison.
+- `results/mechanism/`: structural-scan and QD-reference SOC archive, source hashes, scripts and overlap definitions.
+- `results/kinetics/`: explicitly historical exploratory material, outside the current manuscript's mechanistic evidence; see its README.
 
-## Data and scope
+The 13 SCS-CC2 comparisons retain negative signs, with mean absolute method shift 109.84 meV (10.09–193.74 meV). Four pairs follow a common-geometry workflow; nine combine separately optimized geometries. These selected comparisons do not estimate unbiased validation accuracy or pure method bias.
 
-The processed tables are included to reproduce the reported analyses; commercial quantum-chemistry executables and very large raw output trees are not redistributed. Geometry provenance for the 13-molecule SCS-CC2 audit is recorded in the cross-check table. See `DATA_LICENSE.md` for third-party data attribution and reuse notes.
-
-## License and citation
-
-Code is released under the MIT License. Cite the associated manuscript and the Pollice et al. source dataset when reusing the historical labels. A machine-readable citation record is provided in `CITATION.cff`.
+The mechanism archive includes retained text outputs, inputs, geometries and extracted results. Large orbital checkpoints and NTO cube grids are not redistributed here; the archive README states those limits. No commercial quantum-chemistry executables are redistributed. See `DATA_LICENSE.md` for source-data attribution. Code is MIT licensed; citation metadata are in `CITATION.cff`.

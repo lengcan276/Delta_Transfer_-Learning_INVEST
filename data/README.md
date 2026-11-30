@@ -9,3 +9,5 @@
 The public model input deliberately omits superseded calibrated-gap, sTDA, and exploratory orbital-feature columns. It retains the raw PBE0/def2-SVP gap and oscillator strength as metadata plus the 54 submitted descriptors.
 
 The catalog also contains unlabeled and auxiliary structures used when fitting the unsupervised fingerprint PCA basis. They are not source-domain training labels and must not be counted as the 446-molecule historical training set.
+
+Primary ML uses n = 34; post hoc exclusion sensitivity uses n = 33. See [FEATURES.md](FEATURES.md) for all 22 scalar definitions and the 2,026-structure unsupervised PCA catalog.

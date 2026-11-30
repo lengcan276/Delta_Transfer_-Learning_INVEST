@@ -1,4 +1,4 @@
-mol_id,pre_acquisition_19,prospective_round_15,post_round_additional,ml_sensitivity_n34,ml_prespecified_n33,final_electronic_structure_n35,scscc2_targeted_audit_n13,kinetics_completed_n12,final_classification
+mol_id,pre_acquisition_19,prospective_round_15,post_round_additional,ml_primary_n34,ml_posthoc_sensitivity_n33,final_electronic_structure_n35,scscc2_targeted_audit_n13,legacy_kinetics_completed_n12,final_classification
 5AP_NEt2_NPh2,True,False,False,True,True,True,False,False,positive_gap
 5AP_NEt2_Ph,False,True,False,True,True,True,False,False,positive_gap
 5AP_NMe2_NPh2,False,True,False,True,True,True,False,False,positive_gap

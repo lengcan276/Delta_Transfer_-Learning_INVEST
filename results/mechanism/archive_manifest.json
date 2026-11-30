@@ -1,0 +1,824 @@
+[
+  {
+    "member": "benchmarks/NPh2_Gaussian_S1.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\deliverables\\screening_to_mechanism_20261126\\submission\\1127\\evidence\\multireference\\NPh2_G_Gaussian_S1_CAS12.out",
+    "sha256": "77c3eaa9e57e1dd4b32d62024f56f1d78c0964b2ad1e9d70e81ea6847780b955",
+    "bytes": 3541748
+  },
+  {
+    "member": "benchmarks/NPh2_TDA_S1.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\hnu\\NPh2_benchmark\\04_sa_casscf_12_12_soc_qdnevpt2.out",
+    "sha256": "9acb245b5904bc2cd0e1012f08bb522ce3e70c01250148821e592a4329e2b727",
+    "bytes": 3584464
+  },
+  {
+    "member": "nh23_soc/NH23_eq.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_eq.out",
+    "sha256": "fb7659b8ce87f36395c47aadea18b7319dade5621d861f052d8359dd879d8f35",
+    "bytes": 987592
+  },
+  {
+    "member": "nh23_soc/NH23_m06_m025.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_m025.out",
+    "sha256": "2c26512e72a901a926548d1c3b4c7f59a6c0ddba4538a7b9356e14db238ab710",
+    "bytes": 989438
+  },
+  {
+    "member": "nh23_soc/NH23_m06_m050.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_m050.out",
+    "sha256": "0aa096f85ffe4e8d048332dff187fb9b5bfcd6f0e6d8ac90c93db6462e4f493a",
+    "bytes": 989471
+  },
+  {
+    "member": "nh23_soc/NH23_m06_p025.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_p025.out",
+    "sha256": "57d43c326577bd9c225b3b822cddd1ddd7b8efcbba9ca95d66519c4cd93802e0",
+    "bytes": 990648
+  },
+  {
+    "member": "nh23_soc/NH23_m06_p050.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m06_p050.out",
+    "sha256": "fb6ee16fae30de550df91fec0e14c12257bbf4a0a32eaf332a1788a0a2406f8f",
+    "bytes": 989351
+  },
+  {
+    "member": "nh23_soc/NH23_m07_m025.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_m025.out",
+    "sha256": "0cdc6d5f25cd26f3ed9ffbe0354901fbc2e2d062d8e3b4389ca39f54e9cba269",
+    "bytes": 991280
+  },
+  {
+    "member": "nh23_soc/NH23_m07_m050.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_m050.out",
+    "sha256": "2b4e128591da6a7ddf07380790f93e24d673bcfd7ffdc9ac831039e6f507760c",
+    "bytes": 989576
+  },
+  {
+    "member": "nh23_soc/NH23_m07_p025.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_p025.out",
+    "sha256": "7ec3016155dccca7bbc6ace313e151d5b6e4064fec854d9e3ee518fe95edb84f",
+    "bytes": 990624
+  },
+  {
+    "member": "nh23_soc/NH23_m07_p050.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261123\\delivery\\supporting_data\\multireference_coordinates\\raw\\NH23_m07_p050.out",
+    "sha256": "f98cca5ded8a23293a56f4f40d7f0fdae1fd201ba3678b7ec13f3d2f16b8993d",
+    "bytes": 989119
+  },
+  {
+    "member": "scan/NH23_eq/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_eq\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_eq/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_eq\\CAS10\\cas10.out",
+    "sha256": "c22bc72fc0c947262ba0db0bd9f11c2ba51803c5bbedefee50767711bc66d40c",
+    "bytes": 804074
+  },
+  {
+    "member": "scan/NH23_eq/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_eq\\CAS10\\geometry.xyz",
+    "sha256": "3cbd4ea3c4d6d2d19b9ce4940d7a1837cfb677d267d79257442498574920efbb",
+    "bytes": 1704
+  },
+  {
+    "member": "scan/NH23_eq/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_eq\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_eq/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_eq\\CAS12\\cas12.out",
+    "sha256": "57a7cfbbcd209788b705ec3dbd149b12ecd9aa135f7df511c579637d3676f815",
+    "bytes": 768144
+  },
+  {
+    "member": "scan/NH23_eq/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_eq\\CAS12\\geometry.xyz",
+    "sha256": "3cbd4ea3c4d6d2d19b9ce4940d7a1837cfb677d267d79257442498574920efbb",
+    "bytes": 1704
+  },
+  {
+    "member": "scan/NH23_m06_m025/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m025\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_m025/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m025\\CAS10\\cas10.out",
+    "sha256": "bdad89a01a898b95e0496c98a5c41d4d2194de4e2efaad17eb9dc2017d4886a0",
+    "bytes": 804613
+  },
+  {
+    "member": "scan/NH23_m06_m025/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m025\\CAS10\\geometry.xyz",
+    "sha256": "9d805e04c668af1f9ccf00bb995015100609333b24471c38568ef91c8c804d67",
+    "bytes": 1120
+  },
+  {
+    "member": "scan/NH23_m06_m025/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m025\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_m025/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m025\\CAS12\\cas12.out",
+    "sha256": "23b782f425d4bd387d59775ae3e96321e3a017572359dd6d9362630c279a65df",
+    "bytes": 825411
+  },
+  {
+    "member": "scan/NH23_m06_m025/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m025\\CAS12\\geometry.xyz",
+    "sha256": "9d805e04c668af1f9ccf00bb995015100609333b24471c38568ef91c8c804d67",
+    "bytes": 1120
+  },
+  {
+    "member": "scan/NH23_m06_m050/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m050\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_m050/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m050\\CAS10\\cas10.out",
+    "sha256": "a76dfb49b466b6420f63c75b62e43ef48317188194ea76ad7ad93befbf27c28b",
+    "bytes": 765319
+  },
+  {
+    "member": "scan/NH23_m06_m050/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m050\\CAS10\\geometry.xyz",
+    "sha256": "ff2d536c78b928975583b63d7c62c2ed15f94fce5254b85d881d366971a4ee49",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m06_m050/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m050\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_m050/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m050\\CAS12\\cas12.out",
+    "sha256": "93822c5ede0bc9f86eca1d84cdb8df9ab5160085d719f2ef4f2da741496f1fa1",
+    "bytes": 825145
+  },
+  {
+    "member": "scan/NH23_m06_m050/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_m050\\CAS12\\geometry.xyz",
+    "sha256": "ff2d536c78b928975583b63d7c62c2ed15f94fce5254b85d881d366971a4ee49",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m06_p025/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p025\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_p025/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p025\\CAS10\\cas10.out",
+    "sha256": "d116d97fa2abe9d99aee3a485b02ba13f205a293bda8af77be34fea5bf5ac918",
+    "bytes": 778646
+  },
+  {
+    "member": "scan/NH23_m06_p025/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p025\\CAS10\\geometry.xyz",
+    "sha256": "34358c3f0c6ef8e0bffeeb78d48cf32010bca01737a3bd0fd840b3e9ddb60e79",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m06_p025/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p025\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_p025/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p025\\CAS12\\cas12.out",
+    "sha256": "87ee60a2c93e386202b9e2922893069d841ef002eba1f504b90858de523509c5",
+    "bytes": 827258
+  },
+  {
+    "member": "scan/NH23_m06_p025/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p025\\CAS12\\geometry.xyz",
+    "sha256": "34358c3f0c6ef8e0bffeeb78d48cf32010bca01737a3bd0fd840b3e9ddb60e79",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m06_p050/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p050\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_p050/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p050\\CAS10\\cas10.out",
+    "sha256": "723f77d5546624c8f617de02276707977f49aa6168b7d519f261dba2c313f813",
+    "bytes": 776484
+  },
+  {
+    "member": "scan/NH23_m06_p050/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p050\\CAS10\\geometry.xyz",
+    "sha256": "1bd66193fe51e27424854f9a9d527cee5c7bf8037b0ff694a54a4895dbb1bcc9",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m06_p050/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p050\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m06_p050/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p050\\CAS12\\cas12.out",
+    "sha256": "e82f6f80b1bb70e614dd214f03d0b8dcf523496119201a6d0369d80479271384",
+    "bytes": 827075
+  },
+  {
+    "member": "scan/NH23_m06_p050/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m06_p050\\CAS12\\geometry.xyz",
+    "sha256": "1bd66193fe51e27424854f9a9d527cee5c7bf8037b0ff694a54a4895dbb1bcc9",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m07_m025/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m025\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_m025/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m025\\CAS10\\cas10.out",
+    "sha256": "69d7c32eae0c21cc1f955dba28e34a7727ac8bc041a9d289239e1e237f2e5179",
+    "bytes": 774992
+  },
+  {
+    "member": "scan/NH23_m07_m025/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m025\\CAS10\\geometry.xyz",
+    "sha256": "0624f0611cf16a3a3719feb9081d3a97eb0c071f83bd579046d5ce854dec520d",
+    "bytes": 1120
+  },
+  {
+    "member": "scan/NH23_m07_m025/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m025\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_m025/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m025\\CAS12\\cas12.out",
+    "sha256": "cec2c3fc31c1bd7d8a77ee1a78e35a579455ec57bf1ab7a9b2651d937c9dc0e8",
+    "bytes": 828725
+  },
+  {
+    "member": "scan/NH23_m07_m025/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m025\\CAS12\\geometry.xyz",
+    "sha256": "0624f0611cf16a3a3719feb9081d3a97eb0c071f83bd579046d5ce854dec520d",
+    "bytes": 1120
+  },
+  {
+    "member": "scan/NH23_m07_m050/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m050\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_m050/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m050\\CAS10\\cas10.out",
+    "sha256": "211700f91cd349e620ce955d4eedca9824be60308ab5c749ce221d1d7a6d8fd0",
+    "bytes": 816847
+  },
+  {
+    "member": "scan/NH23_m07_m050/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m050\\CAS10\\geometry.xyz",
+    "sha256": "c471374c0744c4da38c01834ecfc7ed397589d92a7465c9ed9019116076e6e16",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m07_m050/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m050\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_m050/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m050\\CAS12\\cas12.out",
+    "sha256": "a19fa8df4833be94109dac4fa117e38f118c4081418e696899bf7ef6072e8a17",
+    "bytes": 829710
+  },
+  {
+    "member": "scan/NH23_m07_m050/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_m050\\CAS12\\geometry.xyz",
+    "sha256": "c471374c0744c4da38c01834ecfc7ed397589d92a7465c9ed9019116076e6e16",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m07_p025/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p025\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_p025/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p025\\CAS10\\cas10.out",
+    "sha256": "7b7c19113d68a44b377cca10eef7dc5d31ab92eca992b3a063a5c10407a85bb7",
+    "bytes": 796114
+  },
+  {
+    "member": "scan/NH23_m07_p025/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p025\\CAS10\\geometry.xyz",
+    "sha256": "9f7da2a5d0206f0e498aa66d062f7562b65ce5e262bff40da35a230e50d20b35",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m07_p025/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p025\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_p025/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p025\\CAS12\\cas12.out",
+    "sha256": "9a364741de84b403c7c91becfa0a2e91eb88b0d5ba5c233916289f647732ddc4",
+    "bytes": 828362
+  },
+  {
+    "member": "scan/NH23_m07_p025/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p025\\CAS12\\geometry.xyz",
+    "sha256": "9f7da2a5d0206f0e498aa66d062f7562b65ce5e262bff40da35a230e50d20b35",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m07_p050/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p050\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_p050/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p050\\CAS10\\cas10.out",
+    "sha256": "c414aac90d4f20726fca887a7220577f2313e5906be8353b5e011bd7a20aafb5",
+    "bytes": 882221
+  },
+  {
+    "member": "scan/NH23_m07_p050/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p050\\CAS10\\geometry.xyz",
+    "sha256": "e45d033a5d511de27ba2fad9dfa5349727600a9363e85ace9ef3eb1163ccb711",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH23_m07_p050/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p050\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH23_m07_p050/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p050\\CAS12\\cas12.out",
+    "sha256": "3b36cd84df5fc12b7977125bc0e7fd61a877112a29631432817edfc3d51de111",
+    "bytes": 828171
+  },
+  {
+    "member": "scan/NH23_m07_p050/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH23_m07_p050\\CAS12\\geometry.xyz",
+    "sha256": "e45d033a5d511de27ba2fad9dfa5349727600a9363e85ace9ef3eb1163ccb711",
+    "bytes": 1119
+  },
+  {
+    "member": "scan/NH2_theta000/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta000\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta000/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta000\\CAS10\\cas10.out",
+    "sha256": "4ba684caa9b39ef5bb4189342d7184b34faafb401f1fbcf049ba9a517995212f",
+    "bytes": 1255327
+  },
+  {
+    "member": "scan/NH2_theta000/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta000\\CAS10\\geometry.xyz",
+    "sha256": "de7b66d0a80b6dfc0aa5719f7117f6de83af2914b428373a0ca72c303e03dc45",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta000/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta000\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta000/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta000\\CAS12\\cas12.out",
+    "sha256": "149cca1c28ef015f18fb6f13c761761df68a4cddf53342610c39514e8fc34a00",
+    "bytes": 1269288
+  },
+  {
+    "member": "scan/NH2_theta000/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta000\\CAS12\\geometry.xyz",
+    "sha256": "de7b66d0a80b6dfc0aa5719f7117f6de83af2914b428373a0ca72c303e03dc45",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta015/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta015\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta015/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta015\\CAS10\\cas10.out",
+    "sha256": "d5c89f5bf5cd22df0d88c2219b769f14d382357e9b2bd462a7de068faa61c8aa",
+    "bytes": 1234838
+  },
+  {
+    "member": "scan/NH2_theta015/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta015\\CAS10\\geometry.xyz",
+    "sha256": "c507ad9f6694ec436c95ac50ef290c08196a8da327db3889c223708908e4258f",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta015/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta015\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta015/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta015\\CAS12\\cas12.out",
+    "sha256": "3ec8c7af31b45216f140ae1e48218f303ae93972ce2c58164ab67e72a93758c4",
+    "bytes": 1259396
+  },
+  {
+    "member": "scan/NH2_theta015/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta015\\CAS12\\geometry.xyz",
+    "sha256": "c507ad9f6694ec436c95ac50ef290c08196a8da327db3889c223708908e4258f",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta030/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta030\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta030/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta030\\CAS10\\cas10.out",
+    "sha256": "06c0cbaee63adfa5ecedaa7738bee57611b430353dec707820d2ff4aab584873",
+    "bytes": 1271096
+  },
+  {
+    "member": "scan/NH2_theta030/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta030\\CAS10\\geometry.xyz",
+    "sha256": "3f5c756519bfd2854fab8ecc013cf88dc8c9abf89c2387308d2f5dfd8f0f0d92",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta030/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta030\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta030/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta030\\CAS12\\cas12.out",
+    "sha256": "252f5e98e0cc378ec01d5d6071c7e7153d45f68625ba68599cf1478e2ceb207d",
+    "bytes": 1259599
+  },
+  {
+    "member": "scan/NH2_theta030/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta030\\CAS12\\geometry.xyz",
+    "sha256": "3f5c756519bfd2854fab8ecc013cf88dc8c9abf89c2387308d2f5dfd8f0f0d92",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta060_diagnostic/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta060_diagnostic/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS10\\cas10.out",
+    "sha256": "d4fa9d0765d06ca0d480e512c76ad8f04f74ac430149e5c00d98f5a8a31e77a0",
+    "bytes": 1281909
+  },
+  {
+    "member": "scan/NH2_theta060_diagnostic/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS10\\geometry.xyz",
+    "sha256": "2aec05228c3fca61e98227e43ea39a2f1289c4239d0d4527fe32fd99d9dd8cba",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta060_diagnostic/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta060_diagnostic/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS12\\cas12.out",
+    "sha256": "6247ce23533af8eb41da7a3d80d66c90b8f402bf6efa56f4bd9ac7a0e781d28a",
+    "bytes": 1271178
+  },
+  {
+    "member": "scan/NH2_theta060_diagnostic/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta060_diagnostic\\CAS12\\geometry.xyz",
+    "sha256": "2aec05228c3fca61e98227e43ea39a2f1289c4239d0d4527fe32fd99d9dd8cba",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta090_diagnostic/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta090_diagnostic/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS10\\cas10.out",
+    "sha256": "34176789f27a2d1188aeaca543d4e0f337344d3db46711d78b34b02482537b33",
+    "bytes": 1254416
+  },
+  {
+    "member": "scan/NH2_theta090_diagnostic/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS10\\geometry.xyz",
+    "sha256": "b7c86d8707f8cd988262395a61ec2963b0cbf1df775e4915c67e04a6d0cfd772",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NH2_theta090_diagnostic/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NH2_theta090_diagnostic/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS12\\cas12.out",
+    "sha256": "c1f4ca645db2dba518064f922580578e3b53031c73d45b375df7895f35a9e61a",
+    "bytes": 1268074
+  },
+  {
+    "member": "scan/NH2_theta090_diagnostic/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NH2_theta090_diagnostic\\CAS12\\geometry.xyz",
+    "sha256": "b7c86d8707f8cd988262395a61ec2963b0cbf1df775e4915c67e04a6d0cfd772",
+    "bytes": 1657
+  },
+  {
+    "member": "scan/NPh2_theta000/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta000\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta000/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta000\\CAS10\\cas10.out",
+    "sha256": "d2192543970bb282bf8f2594ea5deb70caa7e31f714a3eb9bb84d5ea4fd2e40e",
+    "bytes": 3629138
+  },
+  {
+    "member": "scan/NPh2_theta000/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta000\\CAS10\\geometry.xyz",
+    "sha256": "c05fa99790a934ee79e193492194f8d0f7b97e169110e33b350ddc4007a7a858",
+    "bytes": 3597
+  },
+  {
+    "member": "scan/NPh2_theta000/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta000\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta000/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta000\\CAS12\\cas12.out",
+    "sha256": "1e32178945fb36bdf75ac7c414cb3df42f32993e3479ee1a305754b5c20c37eb",
+    "bytes": 3627471
+  },
+  {
+    "member": "scan/NPh2_theta000/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta000\\CAS12\\geometry.xyz",
+    "sha256": "c05fa99790a934ee79e193492194f8d0f7b97e169110e33b350ddc4007a7a858",
+    "bytes": 3597
+  },
+  {
+    "member": "scan/NPh2_theta015/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta015\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta015/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta015\\CAS10\\cas10.out",
+    "sha256": "c3afc1212555be6ab7435a2a4f3cdc1d1a5067f5f2ac544a79e9858fb446a29d",
+    "bytes": 3613044
+  },
+  {
+    "member": "scan/NPh2_theta015/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta015\\CAS10\\geometry.xyz",
+    "sha256": "9b2b6fc47e0364c33fabba73e1afbe20910e843925c122fe360eef771f1922dc",
+    "bytes": 3597
+  },
+  {
+    "member": "scan/NPh2_theta015/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta015\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta015/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta015\\CAS12\\cas12.out",
+    "sha256": "c1709764ea3746bfd5e15b469e9b7c43df6982cc98b5962c3b6fce1c1df5d406",
+    "bytes": 3658317
+  },
+  {
+    "member": "scan/NPh2_theta015/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta015\\CAS12\\geometry.xyz",
+    "sha256": "9b2b6fc47e0364c33fabba73e1afbe20910e843925c122fe360eef771f1922dc",
+    "bytes": 3597
+  },
+  {
+    "member": "scan/NPh2_theta030/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta030\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta030/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta030\\CAS10\\cas10.out",
+    "sha256": "fa231d8093f31e02b0ee20f7824fcdf166d8f8d65f60ceac6980e78530a0a44f",
+    "bytes": 3640959
+  },
+  {
+    "member": "scan/NPh2_theta030/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta030\\CAS10\\geometry.xyz",
+    "sha256": "843eabe42e10709e172044e7a9e393674069c5f53ff47e8c6d3da14e9969a17a",
+    "bytes": 3594
+  },
+  {
+    "member": "scan/NPh2_theta030/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta030\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta030/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta030\\CAS12\\cas12.out",
+    "sha256": "6163b4e8f893f6f3331d78052393546a9398a71a87b71432b0726bb9e02e3178",
+    "bytes": 3631619
+  },
+  {
+    "member": "scan/NPh2_theta030/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta030\\CAS12\\geometry.xyz",
+    "sha256": "843eabe42e10709e172044e7a9e393674069c5f53ff47e8c6d3da14e9969a17a",
+    "bytes": 3594
+  },
+  {
+    "member": "scan/NPh2_theta045/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta045\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta045/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta045\\CAS10\\cas10.out",
+    "sha256": "e0f7a2c35e5022dd3f05eb5bfec32b63ccd205734d8a34ea6fae09dfec4c0b1a",
+    "bytes": 3686178
+  },
+  {
+    "member": "scan/NPh2_theta045/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta045\\CAS10\\geometry.xyz",
+    "sha256": "6ec2d1370ce5544eef3078f4a6bed0fd4bcfa3c1a9d46bceca257dbc1ea29ccb",
+    "bytes": 3593
+  },
+  {
+    "member": "scan/NPh2_theta045/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta045\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta045/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta045\\CAS12\\cas12.out",
+    "sha256": "5abf880374136f5c61e21a9beead222a3db6220c31910e0876c231133a1c69cc",
+    "bytes": 3698010
+  },
+  {
+    "member": "scan/NPh2_theta045/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta045\\CAS12\\geometry.xyz",
+    "sha256": "6ec2d1370ce5544eef3078f4a6bed0fd4bcfa3c1a9d46bceca257dbc1ea29ccb",
+    "bytes": 3593
+  },
+  {
+    "member": "scan/NPh2_theta060/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta060\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta060/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta060\\CAS10\\cas10.out",
+    "sha256": "993e18d53d290327ab6f690de19642bec5f1e1f7c41687a0195a7344d83192db",
+    "bytes": 3619021
+  },
+  {
+    "member": "scan/NPh2_theta060/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta060\\CAS10\\geometry.xyz",
+    "sha256": "5ef48517e81881bc6f72228ee579e2512056c9c1e2923e46b5dd4806cee8325d",
+    "bytes": 3591
+  },
+  {
+    "member": "scan/NPh2_theta060/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta060\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta060/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta060\\CAS12\\cas12.out",
+    "sha256": "e5024711765afc7e57af281a0cb4a5880b86d671fbd0414040787d453b985b5e",
+    "bytes": 3615489
+  },
+  {
+    "member": "scan/NPh2_theta060/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta060\\CAS12\\geometry.xyz",
+    "sha256": "5ef48517e81881bc6f72228ee579e2512056c9c1e2923e46b5dd4806cee8325d",
+    "bytes": 3591
+  },
+  {
+    "member": "scan/NPh2_theta075/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta075\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta075/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta075\\CAS10\\cas10.out",
+    "sha256": "8177038f85bab24aa3b5b634bc6feb15928de27e921a1ed23dc1db0bc1a72394",
+    "bytes": 3599676
+  },
+  {
+    "member": "scan/NPh2_theta075/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta075\\CAS10\\geometry.xyz",
+    "sha256": "66fc87e3f5a6bd0896e02657b1a4dc8f2244dd8a102c20aea839048abf5a2ef8",
+    "bytes": 3591
+  },
+  {
+    "member": "scan/NPh2_theta075/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta075\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta075/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta075\\CAS12\\cas12.out",
+    "sha256": "8a1a9f0fa0c125f6c30138a2d0c499bd06316df5700cce1e5fd3d60fc47d2b41",
+    "bytes": 3598359
+  },
+  {
+    "member": "scan/NPh2_theta075/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta075\\CAS12\\geometry.xyz",
+    "sha256": "66fc87e3f5a6bd0896e02657b1a4dc8f2244dd8a102c20aea839048abf5a2ef8",
+    "bytes": 3591
+  },
+  {
+    "member": "scan/NPh2_theta090/CAS10/cas10.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta090\\CAS10\\cas10.inp",
+    "sha256": "017deacd960a43759faed827f0483a98bba42a4e87c964c636c513529cd979c7",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta090/CAS10/cas10.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta090\\CAS10\\cas10.out",
+    "sha256": "e2fa953df9e0f2920094148b63c341ee463e8ce88c87f9e79112ecd742584877",
+    "bytes": 3604794
+  },
+  {
+    "member": "scan/NPh2_theta090/CAS10/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta090\\CAS10\\geometry.xyz",
+    "sha256": "ed4433527fc82d6009c6e994d33ab0a16447322227f9c72020d7aca04eba5f94",
+    "bytes": 3589
+  },
+  {
+    "member": "scan/NPh2_theta090/CAS12/cas12.inp",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta090\\CAS12\\cas12.inp",
+    "sha256": "d1e15084b552a6b6cdb90a8d384aab9aa64a94bf81af2076f8825afb11216087",
+    "bytes": 329
+  },
+  {
+    "member": "scan/NPh2_theta090/CAS12/cas12.out",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta090\\CAS12\\cas12.out",
+    "sha256": "2149ce86bb31e2fa63e007bc00fd9ebe86c39bca59b63963b905abaed24cd5ca",
+    "bytes": 3646640
+  },
+  {
+    "member": "scan/NPh2_theta090/CAS12/geometry.xyz",
+    "source_path": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\login01\\scan\\NPh2_theta090\\CAS12\\geometry.xyz",
+    "sha256": "ed4433527fc82d6009c6e994d33ab0a16447322227f9c72020d7aca04eba5f94",
+    "bytes": 3589
+  }
+]

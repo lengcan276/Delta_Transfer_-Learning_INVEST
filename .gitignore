@@ -11,3 +11,6 @@ results/**/reproduced_*.json
 results/**/retrained_*.csv
 figures/*.tmp.svg
 data/processed/rdkit_features.csv
+
+results/mechanism/raw/
+results/mechanism/reproduced/

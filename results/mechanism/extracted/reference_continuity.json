@@ -1,0 +1,98 @@
+[
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261122\\data\\raw\\branch_edge_overlap_CAS12_minus_to_plus.json",
+    "edge": "CAS12_minus_to_plus",
+    "S1_overlap": 0.9268380063072577,
+    "T1_overlap": 0.9268231257733268,
+    "S1_TDM": 0.9991977200579242,
+    "T1_TDM": 0.9991755904013802,
+    "points": [
+      "CAS12_minus_to_plus_R0",
+      "CAS12_minus_to_plus_opposite_endpoint"
+    ]
+  },
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\publication_revision_20261122\\data\\raw\\branch_edge_overlap_CAS12_plus_to_minus.json",
+    "edge": "CAS12_plus_to_minus",
+    "S1_overlap": 0.926836640082868,
+    "T1_overlap": 0.9268199567132268,
+    "S1_TDM": 0.9991970015780834,
+    "T1_TDM": 0.9991728441629893,
+    "points": [
+      "CAS12_plus_to_minus_R0",
+      "CAS12_plus_to_minus_opposite_endpoint"
+    ]
+  },
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\server_final_extract_20261121\\outer_edge_overlap_m06_m025_to_m050.json",
+    "edge": "m06_m025_to_m050",
+    "S1_overlap": 0.9268355691326767,
+    "T1_overlap": 0.926816856480816,
+    "S1_TDM": 0.9991963425142267,
+    "T1_TDM": 0.999169891724295,
+    "points": [
+      "CAS12_SOC_m06m025",
+      "NH23_m06_m050_CAS12"
+    ]
+  },
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\server_final_extract_20261121\\outer_edge_overlap_m06_p025_to_p050.json",
+    "edge": "m06_p025_to_p050",
+    "S1_overlap": 0.9268396803665222,
+    "T1_overlap": 0.9268263793777861,
+    "S1_TDM": 0.9991985075081464,
+    "T1_TDM": 0.9991781362125534,
+    "points": [
+      "CAS12_SOC_m06p025",
+      "NH23_m06_p050_CAS12"
+    ]
+  },
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\server_final_extract_20261121\\outer_edge_overlap_m07_m025_to_m050.json",
+    "edge": "m07_m025_to_m050",
+    "S1_overlap": 0.8890951433962007,
+    "T1_overlap": 0.8890800361184861,
+    "S1_TDM": 0.9989033119727208,
+    "T1_TDM": 0.9988841833332114,
+    "points": [
+      "CAS12_SOC_mode7_m025",
+      "NH23_m07_m050_CAS12"
+    ]
+  },
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\server_final_extract_20261121\\outer_edge_overlap_m07_p025_to_p050.json",
+    "edge": "m07_p025_to_p050",
+    "S1_overlap": 0.8891079736866586,
+    "T1_overlap": 0.8890985846095844,
+    "S1_TDM": 0.9989122576333828,
+    "T1_TDM": 0.9988991040743901,
+    "points": [
+      "CAS12_SOC_mode7_p025",
+      "NH23_m07_p050_CAS12"
+    ]
+  },
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\branch_edge_overlap_CAS12_m025.json",
+    "edge": "CAS12_m025",
+    "S1_overlap": 0.8890989353015428,
+    "T1_overlap": 0.8890859632236077,
+    "S1_TDM": 0.9989062848158532,
+    "T1_TDM": 0.9988892401748815,
+    "points": [
+      "CAS12_minus_to_plus_R0",
+      "CAS12_mode7_m025_archived"
+    ]
+  },
+  {
+    "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\branch_edge_overlap_CAS12_p025.json",
+    "edge": "CAS12_p025",
+    "S1_overlap": 0.8891029957900811,
+    "T1_overlap": 0.889091908531097,
+    "S1_TDM": 0.9989091413043283,
+    "T1_TDM": 0.9988940477910897,
+    "points": [
+      "CAS12_minus_to_plus_R0",
+      "CAS12_mode7_p025_archived"
+    ]
+  }
+]

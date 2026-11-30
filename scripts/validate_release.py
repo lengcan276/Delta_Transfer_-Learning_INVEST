@@ -71,19 +71,23 @@ def main():
     residual = model[(model["set"].str.startswith("n=33")) & (model["model"] == "Residual Delta-transfer")].iloc[0]
     require(abs(residual["MAE_meV"] - 52.086959787019026) < 1e-9, "residual MAE drifted")
 
+    primary = model[(model["n"] == 34) & (model["model"] == "Residual Delta-transfer")].iloc[0]
+    require(abs(primary["MAE_meV"] - 73.59958951634516) < 1e-9, "primary residual MAE drifted")
+    require(metrics["retrospective_ml"]["primary_n"] == 34 and metrics["retrospective_ml"]["posthoc_sensitivity_n"] == 33, "primary/sensitivity roles drifted")
+
     lambdas = pd.read_csv(ROOT / "results" / "kinetics" / "lambda_components.csv")
     require(len(lambdas) == 12 and int((lambdas["lambda_T"] <= 0).sum()) == 9,
             "kinetic completion or non-positive lambda_T count drifted")
 
     membership = pd.read_csv(ROOT / "results" / "dataset_membership.csv")
     require(len(membership) == 35, "membership table must contain 35 rows")
-    require(int(membership["ml_prespecified_n33"].sum()) == 33, "membership n=33 drifted")
-    require(int(membership["ml_sensitivity_n34"].sum()) == 34, "membership n=34 drifted")
+    require(int(membership["ml_posthoc_sensitivity_n33"].sum()) == 33, "membership n=33 drifted")
+    require(int(membership["ml_primary_n34"].sum()) == 34, "membership n=34 drifted")
     require(int(membership["scscc2_targeted_audit_n13"].sum()) == 13, "membership n=13 drifted")
-    require(int(membership["kinetics_completed_n12"].sum()) == 12, "membership n=12 drifted")
+    require(int(membership["legacy_kinetics_completed_n12"].sum()) == 12, "membership n=12 drifted")
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    forbidden = [r"0\.5501", r"TURBOMOLE 7\.5\.1", r"mixed methods", r"95% CI", r"three confidence levels"]
+    forbidden = [r"0\.5501", r"TURBOMOLE V8\.0", r"mixed methods", r"95% CI", r"three confidence levels"]
     require(not any(re.search(pattern, readme, re.IGNORECASE) for pattern in forbidden),
             "README contains a superseded manuscript claim")
 

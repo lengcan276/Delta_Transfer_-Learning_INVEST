@@ -8,11 +8,11 @@ authors:
   - family-names: Si
     given-names: Yubing
 repository-code: "https://github.com/lengcan276/Delta_Transfer_-Learning_INVEST"
-date-released: 2026-08-28
+date-released: 2026-11-30
 license: MIT
 preferred-citation:
   type: article
-  title: "Model-Guided Discovery of Inverted Singlet-Triplet Molecules through Source-Informed Learning and Correlated-Wavefunction Evaluation"
+  title: "Model-Guided Screening Reveals Distinct Structural Responses of Singlet–Triplet Gaps and Spin–Orbit Coupling in Heptazines"
   authors:
     - family-names: Leng
       given-names: Can

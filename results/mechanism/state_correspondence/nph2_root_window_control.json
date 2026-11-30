@@ -1,0 +1,12 @@
+{
+  "state_7S6T": -4.466727095324798,
+  "state_3S3T": 1.6932471686603674,
+  "fixed_7S6T": -4.47420679396846,
+  "fixed_3S3T": 1.6930698819810375,
+  "fixed_shift": 6.1672766759494975,
+  "S1_overlap": 0.9879683737843218,
+  "S1_TDM_similarity": 0.9955656056238308,
+  "T1_overlap": 0.9897265552475921,
+  "T1_TDM_similarity": 0.9972209521657488,
+  "tracking_source_contains_values": true
+}

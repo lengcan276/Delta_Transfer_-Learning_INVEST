@@ -1,0 +1,39 @@
+{
+  "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\hnu\\jobs\\Hz_NH23__S1freq\\calc.out",
+  "sha256": "d8ef7a3271b169c42bb444df15dc84223d24d16cb8ca1a44b124fac1fc2088c0",
+  "lines": [
+    {
+      "line": 2439,
+      "text": "Irrep              :   0"
+    },
+    {
+      "line": 2476,
+      "text": "Irrep              :   0"
+    },
+    {
+      "line": 2674,
+      "text": "     6:      77.17 cm**-1"
+    },
+    {
+      "line": 2675,
+      "text": "     7:      85.49 cm**-1"
+    },
+    {
+      "line": 3684,
+      "text": "regular conditions. The full point group may not be assigned correctly. If the"
+    },
+    {
+      "line": 3685,
+      "text": "symmetry appears to be too low, please try increasing the cleaning tolerance"
+    },
+    {
+      "line": 3689,
+      "text": "Note: Only C1 symmetry has been detected, increase convergence thresholds "
+    },
+    {
+      "line": 3696,
+      "text": "Point Group:  C1, Symmetry Number:   1  "
+    }
+  ],
+  "conclusion": "Only C1 detected with explicit assignment warning. No validated higher point group or vibrational irreps recovered; do not infer strict symmetry-forbidden SOC."
+}

@@ -1,0 +1,224 @@
+{
+  "source": "E:\\v13\\INVEST-n13_latest\\results\\coordinate_selective_validation_20261119\\sources\\hnu\\NPh2_benchmark\\04_sa_casscf_12_12_soc_qdnevpt2.out",
+  "interpretation": "All 3 singlet and 3 triplet roots transformed for each Ms. No scalar-only rotation. Rounding and native operator-density identity still limit precision.",
+  "hamiltonian_checks": {
+    "3": {
+      "source_start_line": 47386,
+      "printed_preprocessing_H_Eh": [
+        [
+          -2419.841051,
+          0.019016,
+          0.003548
+        ],
+        [
+          0.018887,
+          -2419.823458,
+          0.002885
+        ],
+        [
+          0.003658,
+          0.002677,
+          -2419.734237
+        ]
+      ],
+      "symmetrized_H_Eh": [
+        [
+          -2419.841051,
+          0.018951500000000003,
+          0.003603
+        ],
+        [
+          0.018951500000000003,
+          -2419.823458,
+          0.002781
+        ],
+        [
+          0.003603,
+          0.002781,
+          -2419.734237
+        ]
+      ],
+      "reconstructed_U_columns_are_QD_roots": [
+        [
+          -0.8435611024778966,
+          0.53549547243152,
+          0.0406111486123998
+        ],
+        [
+          0.5368757990258066,
+          0.8427299132118993,
+          0.03963167670268461
+        ],
+        [
+          0.013001646306405823,
+          -0.0552348837530022,
+          0.9983887343165064
+        ]
+      ],
+      "U_orthogonality_error": 4.440892098500626e-16,
+      "eigen_residual_Eh": 1.1368683772161603e-12,
+      "max_energy_difference_from_native_QD_meV": 0.0157593714092834,
+      "caveat": "Hermiticity is imposed by documented Van Vleck symmetrization; this does not verify an unprinted high-precision native matrix."
+    },
+    "1": {
+      "source_start_line": 47464,
+      "printed_preprocessing_H_Eh": [
+        [
+          -2419.919428,
+          0.002638,
+          0.000529
+        ],
+        [
+          0.002683,
+          -2419.806543,
+          0.012395
+        ],
+        [
+          0.00066,
+          0.011843,
+          -2419.848191
+        ]
+      ],
+      "symmetrized_H_Eh": [
+        [
+          -2419.919428,
+          0.0026605,
+          0.0005945
+        ],
+        [
+          0.0026605,
+          -2419.806543,
+          0.012119
+        ],
+        [
+          0.0005945,
+          0.012119,
+          -2419.848191
+        ]
+      ],
+      "reconstructed_U_columns_are_QD_roots": [
+        [
+          -0.9997239986397948,
+          -0.0017477141190883254,
+          0.023428018247760155
+        ],
+        [
+          0.023074811397216243,
+          -0.26039389281497843,
+          0.9652266954781371
+        ],
+        [
+          0.004413572548666507,
+          0.9655008886997564,
+          0.2603623519200466
+        ]
+      ],
+      "U_orthogonality_error": 2.220446049250313e-16,
+      "eigen_residual_Eh": 1.3642420526593924e-12,
+      "max_energy_difference_from_native_QD_meV": 0.009646934563104318,
+      "caveat": "Hermiticity is imposed by documented Van Vleck symmetrization; this does not verify an unprinted high-precision native matrix."
+    }
+  },
+  "SOC_norm_comparison": [
+    {
+      "singlet_root": 0,
+      "triplet_root": 0,
+      "full_matrix_transformed_norm_cm_1": 1.7170906149128515,
+      "native_QD_norm_cm_1": 1.7168101234557072,
+      "absolute_difference_cm_1": 0.00028049145714437174,
+      "native_rounding_interval_cm_1": [
+        1.7160184293882164,
+        1.717602253142444
+      ]
+    },
+    {
+      "singlet_root": 0,
+      "triplet_root": 1,
+      "full_matrix_transformed_norm_cm_1": 0.11657038691591332,
+      "native_QD_norm_cm_1": 0.1173882447266335,
+      "absolute_difference_cm_1": 0.0008178578107201906,
+      "native_rounding_interval_cm_1": [
+        0.11646995320682496,
+        0.11831103076213983
+      ]
+    },
+    {
+      "singlet_root": 0,
+      "triplet_root": 2,
+      "full_matrix_transformed_norm_cm_1": 0.2022395921856509,
+      "native_QD_norm_cm_1": 0.2025586334867018,
+      "absolute_difference_cm_1": 0.00031904130105089856,
+      "native_rounding_interval_cm_1": [
+        0.20151240656594818,
+        0.2036062376254716
+      ]
+    },
+    {
+      "singlet_root": 1,
+      "triplet_root": 0,
+      "full_matrix_transformed_norm_cm_1": 0.05193992649648769,
+      "native_QD_norm_cm_1": 0.050675437837279715,
+      "absolute_difference_cm_1": 0.001264488659207974,
+      "native_rounding_interval_cm_1": [
+        0.04967142035416342,
+        0.05168655531180232
+      ]
+    },
+    {
+      "singlet_root": 1,
+      "triplet_root": 1,
+      "full_matrix_transformed_norm_cm_1": 1.469313238533474,
+      "native_QD_norm_cm_1": 1.469016677917579,
+      "absolute_difference_cm_1": 0.0002965606158948919,
+      "native_rounding_interval_cm_1": [
+        1.4680004257492572,
+        1.470033162891232
+      ]
+    },
+    {
+      "singlet_root": 1,
+      "triplet_root": 2,
+      "full_matrix_transformed_norm_cm_1": 1.1619681086593503,
+      "native_QD_norm_cm_1": 1.1619681579113947,
+      "absolute_difference_cm_1": 4.925204444283793e-08,
+      "native_rounding_interval_cm_1": [
+        1.1609467042030828,
+        1.1629898967746881
+      ]
+    },
+    {
+      "singlet_root": 2,
+      "triplet_root": 0,
+      "full_matrix_transformed_norm_cm_1": 1.4927691814024726,
+      "native_QD_norm_cm_1": 1.4933733625587406,
+      "absolute_difference_cm_1": 0.0006041811562680355,
+      "native_rounding_interval_cm_1": [
+        1.492369005976739,
+        1.4943779642379633
+      ]
+    },
+    {
+      "singlet_root": 2,
+      "triplet_root": 1,
+      "full_matrix_transformed_norm_cm_1": 0.06987839699506483,
+      "native_QD_norm_cm_1": 0.070164093381159,
+      "absolute_difference_cm_1": 0.00028569638609417247,
+      "native_rounding_interval_cm_1": [
+        0.06911765331664553,
+        0.07121446482281531
+      ]
+    },
+    {
+      "singlet_root": 2,
+      "triplet_root": 2,
+      "full_matrix_transformed_norm_cm_1": 0.055402695583126625,
+      "native_QD_norm_cm_1": 0.05539855593785816,
+      "absolute_difference_cm_1": 4.139645268463887e-06,
+      "native_rounding_interval_cm_1": [
+        0.05463744137493995,
+        0.05617383732664166
+      ]
+    }
+  ],
+  "max_SOC_norm_difference_cm_1": 0.001264488659207974
+}

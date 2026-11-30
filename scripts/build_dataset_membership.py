@@ -35,11 +35,11 @@ def main():
             "pre_acquisition_19": mol_id in pre_ids,
             "prospective_round_15": mol_id in prospective_ids,
             "post_round_additional": mol_id == "Hz_NPh23",
-            "ml_sensitivity_n34": mol_id in (pre_ids | prospective_ids),
-            "ml_prespecified_n33": mol_id in ((pre_ids | prospective_ids) - {"Hz_NH23"}),
+            "ml_primary_n34": mol_id in (pre_ids | prospective_ids),
+            "ml_posthoc_sensitivity_n33": mol_id in ((pre_ids | prospective_ids) - {"Hz_NH23"}),
             "final_electronic_structure_n35": True,
             "scscc2_targeted_audit_n13": mol_id in scs,
-            "kinetics_completed_n12": mol_id in kinetics,
+            "legacy_kinetics_completed_n12": mol_id in kinetics,
             "final_classification": classes[mol_id],
         })
     output = ROOT / "results" / "dataset_membership.csv"

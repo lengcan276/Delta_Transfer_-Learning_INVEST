@@ -1,9 +1,13 @@
 {
-  "submission_alignment_date": "2026-08-27",
+  "submission_alignment_date": "2026-11-29",
   "library": {
     "source_labels": 446,
     "target_library": 155,
-    "target_scaffolds": {"Hz": 90, "5AP": 55, "BN-PAH": 10},
+    "target_scaffolds": {
+      "Hz": 90,
+      "5AP": 55,
+      "BN-PAH": 10
+    },
     "pre_acquisition_target_labels": 19
   },
   "acquisition": {
@@ -12,8 +16,22 @@
     "selected": 16,
     "completed_in_round": 15,
     "negative_or_dark_negative_in_round": 7,
-    "allocation": {"dispersion": 5, "near_zero": 5, "oscillator_weighted": 4, "raw_distance": 2},
-    "prospective_scaffold_table": [[7, 3], [0, 5]],
+    "allocation": {
+      "dispersion": 5,
+      "near_zero": 5,
+      "oscillator_weighted": 4,
+      "raw_distance": 2
+    },
+    "prospective_scaffold_table": [
+      [
+        7,
+        3
+      ],
+      [
+        0,
+        5
+      ]
+    ],
     "prospective_fisher_two_sided_p": 0.02564102564102564
   },
   "final_electronic_structure_cohort": {
@@ -26,8 +44,6 @@
     "fisher_two_sided_p": 0.015245230461483794
   },
   "retrospective_ml": {
-    "prespecified_n": 33,
-    "sensitivity_n": 34,
     "shared_descriptors": 54,
     "pca_components": 32,
     "rdkit_descriptors": 22,
@@ -36,6 +52,16 @@
       "RMSE_meV": 66.92099932473117,
       "sign_accuracy": 0.7878787878787878,
       "Spearman_rho": 0.7496657754010696
+    },
+    "primary_n": 34,
+    "posthoc_sensitivity_n": 33,
+    "exclusion_basis": "Post hoc outcome-based exclusion of Hz_NH23; sensitivity analysis only",
+    "pca_catalog_n": 2026,
+    "residual_delta_transfer_primary_n34": {
+      "MAE_meV": 73.59958951634516,
+      "RMSE_meV": 114.85578863098098,
+      "sign_accuracy": 0.7647058823529411,
+      "Spearman_rho": 0.5996944232238349
     }
   },
   "scscc2_targeted_audit": {
@@ -46,9 +72,10 @@
     "maximum_absolute_method_shift_meV": 193.74,
     "interpretation": "Targeted ADC(2)-screened cohort; sign consistency only, not an unbiased validation sample or a geometry-controlled method-bias estimate."
   },
-  "kinetics": {
+  "legacy_kinetics": {
     "completed": 12,
     "non_positive_lambda_T": 9,
-    "interpretation": "Mechanistic Marcus estimates; not quantitative rate predictions or a definitive ranking."
+    "interpretation": "Mechanistic Marcus estimates; not quantitative rate predictions or a definitive ranking.",
+    "current_manuscript": false
   }
 }

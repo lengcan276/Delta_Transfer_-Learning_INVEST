@@ -1,0 +1,1 @@
+These are retained state-correspondence and coordinate-definition records. Historical paths are provenance. Full orbital checkpoints required for wavefunction-overlap recomputation are not included. No JSON claim is a substitute for checking its method, geometry and state definition.
